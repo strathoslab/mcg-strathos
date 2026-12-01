@@ -2,10 +2,10 @@
   "meta": {
     "producto": "Monitor de Conflictos Geopolíticos (MCG) — historial de señales",
     "organizacion": "Strathos Lab",
-    "actualizado_utc": "2026-11-28 03:47:03 UTC",
-    "dias_registrados": 96,
+    "actualizado_utc": "2026-12-01 10:30:14 UTC",
+    "dias_registrados": 97,
     "desde": "2026-07-15",
-    "hasta": "2026-11-28",
+    "hasta": "2026-12-01",
     "encuadre": "Registro histórico de movimientos fuera de rango. La recurrencia indica persistencia de tensión en un activo, no causalidad respecto del conflicto."
   },
   "recurrentes": [
@@ -14,8 +14,8 @@
       "nombre": "Futuros de Maíz",
       "teatro": "Rusia–Ucrania",
       "conflicto": "Rusia - Ucrania",
-      "veces": 51,
-      "ultima_fecha": "2026-11-28"
+      "veces": 52,
+      "ultima_fecha": "2026-12-01"
     },
     {
       "ticker": "KC=F",
@@ -58,6 +58,14 @@
       "ultima_fecha": "2026-11-21"
     },
     {
+      "ticker": "BZ=F",
+      "nombre": "Petróleo Brent",
+      "teatro": "Rusia–Ucrania",
+      "conflicto": "Rusia - Ucrania",
+      "veces": 17,
+      "ultima_fecha": "2026-12-01"
+    },
+    {
       "ticker": "ESLT",
       "nombre": "Elbit Systems",
       "teatro": "Complejo Israel–Irán",
@@ -66,20 +74,20 @@
       "ultima_fecha": "2026-11-18"
     },
     {
+      "ticker": "ZW=F",
+      "nombre": "Futuros de Trigo",
+      "teatro": "Rusia–Ucrania",
+      "conflicto": "Rusia - Ucrania",
+      "veces": 17,
+      "ultima_fecha": "2026-12-01"
+    },
+    {
       "ticker": "ADM",
       "nombre": "Archer-Daniels-Midland",
       "teatro": "Rusia–Ucrania",
       "conflicto": "Rusia - Ucrania",
       "veces": 16,
       "ultima_fecha": "2026-11-25"
-    },
-    {
-      "ticker": "BZ=F",
-      "nombre": "Petróleo Brent",
-      "teatro": "Rusia–Ucrania",
-      "conflicto": "Rusia - Ucrania",
-      "veces": 16,
-      "ultima_fecha": "2026-11-10"
     },
     {
       "ticker": "EWT",
@@ -112,14 +120,6 @@
       "conflicto": "China - Taiwán",
       "veces": 16,
       "ultima_fecha": "2026-11-24"
-    },
-    {
-      "ticker": "ZW=F",
-      "nombre": "Futuros de Trigo",
-      "teatro": "Rusia–Ucrania",
-      "conflicto": "Rusia - Ucrania",
-      "veces": 16,
-      "ultima_fecha": "2026-11-28"
     },
     {
       "ticker": "EMB",
@@ -362,12 +362,28 @@
       "ultima_fecha": "2026-11-24"
     },
     {
+      "ticker": "PANW",
+      "nombre": "Palo Alto Networks",
+      "teatro": "Complejo Israel–Irán",
+      "conflicto": "Irán–Israel–EE.UU.",
+      "veces": 11,
+      "ultima_fecha": "2026-12-01"
+    },
+    {
       "ticker": "RTX",
       "nombre": "RTX Corp",
       "teatro": "Complejo Israel–Irán",
       "conflicto": "Irán–Israel–EE.UU.",
       "veces": 11,
       "ultima_fecha": "2026-11-10"
+    },
+    {
+      "ticker": "ZIM",
+      "nombre": "Zim Integrated Shipping",
+      "teatro": "Complejo Israel–Irán",
+      "conflicto": "Irán–Israel–EE.UU.",
+      "veces": 11,
+      "ultima_fecha": "2026-12-01"
     },
     {
       "ticker": "NOC",
@@ -378,28 +394,20 @@
       "ultima_fecha": "2026-10-22"
     },
     {
-      "ticker": "PANW",
-      "nombre": "Palo Alto Networks",
-      "teatro": "Complejo Israel–Irán",
-      "conflicto": "Irán–Israel–EE.UU.",
-      "veces": 10,
-      "ultima_fecha": "2026-11-20"
-    },
-    {
-      "ticker": "ZIM",
-      "nombre": "Zim Integrated Shipping",
-      "teatro": "Complejo Israel–Irán",
-      "conflicto": "Irán–Israel–EE.UU.",
-      "veces": 10,
-      "ultima_fecha": "2026-11-13"
-    },
-    {
       "ticker": "AAPL",
       "nombre": "Apple",
       "teatro": "Indo-Pacífico",
       "conflicto": "China - Taiwán",
       "veces": 9,
       "ultima_fecha": "2026-11-06"
+    },
+    {
+      "ticker": "AMKBY",
+      "nombre": "A.P. Møller-Mærsk (ADR)",
+      "teatro": "Indo-Pacífico",
+      "conflicto": "Disputas marítimas",
+      "veces": 9,
+      "ultima_fecha": "2026-12-01"
     },
     {
       "ticker": "GIL",
@@ -434,14 +442,6 @@
       "ultima_fecha": "2026-11-19"
     },
     {
-      "ticker": "AMKBY",
-      "nombre": "A.P. Møller-Mærsk (ADR)",
-      "teatro": "Indo-Pacífico",
-      "conflicto": "Disputas marítimas",
-      "veces": 8,
-      "ultima_fecha": "2026-11-25"
-    },
-    {
       "ticker": "LMT",
       "nombre": "Lockheed Martin",
       "teatro": "Rusia–Ucrania",
@@ -451,6 +451,66 @@
     }
   ],
   "dias": [
+    {
+      "fecha": "2026-12-01",
+      "actualizado_utc": "2026-12-01 10:30:14 UTC",
+      "senales": [
+        {
+          "ticker": "ZW=F",
+          "nombre": "Futuros de Trigo",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": 5.53,
+          "var_30d_pct": -1.99,
+          "z_score": 3.23
+        },
+        {
+          "ticker": "ZC=F",
+          "nombre": "Futuros de Maíz",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": 3.63,
+          "var_30d_pct": 1.95,
+          "z_score": 2.96
+        },
+        {
+          "ticker": "PANW",
+          "nombre": "Palo Alto Networks",
+          "teatro": "Complejo Israel–Irán",
+          "conflicto": "Irán–Israel–EE.UU.",
+          "var_1d_pct": 10.14,
+          "var_30d_pct": 6.15,
+          "z_score": 2.32
+        },
+        {
+          "ticker": "ZIM",
+          "nombre": "Zim Integrated Shipping",
+          "teatro": "Complejo Israel–Irán",
+          "conflicto": "Irán–Israel–EE.UU.",
+          "var_1d_pct": 3.22,
+          "var_30d_pct": 8.09,
+          "z_score": 1.8
+        },
+        {
+          "ticker": "BZ=F",
+          "nombre": "Petróleo Brent",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": -6.39,
+          "var_30d_pct": -23.88,
+          "z_score": -1.78
+        },
+        {
+          "ticker": "AMKBY",
+          "nombre": "A.P. Møller-Mærsk (ADR)",
+          "teatro": "Indo-Pacífico",
+          "conflicto": "Disputas marítimas",
+          "var_1d_pct": 3.4,
+          "var_30d_pct": -16.38,
+          "z_score": 1.5
+        }
+      ]
+    },
     {
       "fecha": "2026-11-28",
       "actualizado_utc": "2026-11-28 03:47:03 UTC",
