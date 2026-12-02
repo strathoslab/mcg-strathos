@@ -2,10 +2,10 @@
   "meta": {
     "producto": "Monitor de Conflictos Geopolíticos (MCG) — historial de señales",
     "organizacion": "Strathos Lab",
-    "actualizado_utc": "2026-12-01 10:30:14 UTC",
-    "dias_registrados": 97,
+    "actualizado_utc": "2026-12-02 17:19:00 UTC",
+    "dias_registrados": 98,
     "desde": "2026-07-15",
-    "hasta": "2026-12-01",
+    "hasta": "2026-12-02",
     "encuadre": "Registro histórico de movimientos fuera de rango. La recurrencia indica persistencia de tensión en un activo, no causalidad respecto del conflicto."
   },
   "recurrentes": [
@@ -14,8 +14,8 @@
       "nombre": "Futuros de Maíz",
       "teatro": "Rusia–Ucrania",
       "conflicto": "Rusia - Ucrania",
-      "veces": 52,
-      "ultima_fecha": "2026-12-01"
+      "veces": 53,
+      "ultima_fecha": "2026-12-02"
     },
     {
       "ticker": "KC=F",
@@ -58,6 +58,14 @@
       "ultima_fecha": "2026-11-21"
     },
     {
+      "ticker": "ZW=F",
+      "nombre": "Futuros de Trigo",
+      "teatro": "Rusia–Ucrania",
+      "conflicto": "Rusia - Ucrania",
+      "veces": 18,
+      "ultima_fecha": "2026-12-02"
+    },
+    {
       "ticker": "BZ=F",
       "nombre": "Petróleo Brent",
       "teatro": "Rusia–Ucrania",
@@ -72,14 +80,6 @@
       "conflicto": "Irán–Israel–EE.UU.",
       "veces": 17,
       "ultima_fecha": "2026-11-18"
-    },
-    {
-      "ticker": "ZW=F",
-      "nombre": "Futuros de Trigo",
-      "teatro": "Rusia–Ucrania",
-      "conflicto": "Rusia - Ucrania",
-      "veces": 17,
-      "ultima_fecha": "2026-12-01"
     },
     {
       "ticker": "ADM",
@@ -152,6 +152,22 @@
       "conflicto": "Irán–Israel–EE.UU.",
       "veces": 14,
       "ultima_fecha": "2026-11-07"
+    },
+    {
+      "ticker": "JPY=X",
+      "nombre": "Yen Japonés",
+      "teatro": "Indo-Pacífico",
+      "conflicto": "China - Taiwán",
+      "veces": 14,
+      "ultima_fecha": "2026-12-02"
+    },
+    {
+      "ticker": "PA=F",
+      "nombre": "Futuros de Paladio",
+      "teatro": "Rusia–Ucrania",
+      "conflicto": "Rusia - Ucrania",
+      "veces": 14,
+      "ultima_fecha": "2026-12-02"
     },
     {
       "ticker": "TSM",
@@ -234,14 +250,6 @@
       "ultima_fecha": "2026-11-28"
     },
     {
-      "ticker": "JPY=X",
-      "nombre": "Yen Japonés",
-      "teatro": "Indo-Pacífico",
-      "conflicto": "China - Taiwán",
-      "veces": 13,
-      "ultima_fecha": "2026-11-12"
-    },
-    {
       "ticker": "LIT",
       "nombre": "Global X Lithium & Battery Tech ETF",
       "teatro": "África de Recursos Críticos",
@@ -264,14 +272,6 @@
       "conflicto": "Ecuador",
       "veces": 13,
       "ultima_fecha": "2026-11-24"
-    },
-    {
-      "ticker": "PA=F",
-      "nombre": "Futuros de Paladio",
-      "teatro": "Rusia–Ucrania",
-      "conflicto": "Rusia - Ucrania",
-      "veces": 13,
-      "ultima_fecha": "2026-11-28"
     },
     {
       "ticker": "URA",
@@ -451,6 +451,48 @@
     }
   ],
   "dias": [
+    {
+      "fecha": "2026-12-02",
+      "actualizado_utc": "2026-12-02 17:19:00 UTC",
+      "senales": [
+        {
+          "ticker": "ZW=F",
+          "nombre": "Futuros de Trigo",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": 5.18,
+          "var_30d_pct": -2.1,
+          "z_score": 3.12
+        },
+        {
+          "ticker": "ZC=F",
+          "nombre": "Futuros de Maíz",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": 3.59,
+          "var_30d_pct": 3.07,
+          "z_score": 2.92
+        },
+        {
+          "ticker": "PA=F",
+          "nombre": "Futuros de Paladio",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": 9.71,
+          "var_30d_pct": 0.35,
+          "z_score": 2.82
+        },
+        {
+          "ticker": "JPY=X",
+          "nombre": "Yen Japonés",
+          "teatro": "Indo-Pacífico",
+          "conflicto": "China - Taiwán",
+          "var_1d_pct": 0.8,
+          "var_30d_pct": 1.89,
+          "z_score": 2.24
+        }
+      ]
+    },
     {
       "fecha": "2026-12-01",
       "actualizado_utc": "2026-12-01 10:30:14 UTC",
