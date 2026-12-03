@@ -2,10 +2,10 @@
   "meta": {
     "producto": "Monitor de Conflictos Geopolíticos (MCG) — historial de señales",
     "organizacion": "Strathos Lab",
-    "actualizado_utc": "2026-12-02 17:19:00 UTC",
-    "dias_registrados": 98,
+    "actualizado_utc": "2026-12-03 21:24:11 UTC",
+    "dias_registrados": 99,
     "desde": "2026-07-15",
-    "hasta": "2026-12-02",
+    "hasta": "2026-12-03",
     "encuadre": "Registro histórico de movimientos fuera de rango. La recurrencia indica persistencia de tensión en un activo, no causalidad respecto del conflicto."
   },
   "recurrentes": [
@@ -14,8 +14,8 @@
       "nombre": "Futuros de Maíz",
       "teatro": "Rusia–Ucrania",
       "conflicto": "Rusia - Ucrania",
-      "veces": 53,
-      "ultima_fecha": "2026-12-02"
+      "veces": 54,
+      "ultima_fecha": "2026-12-03"
     },
     {
       "ticker": "KC=F",
@@ -42,6 +42,22 @@
       "ultima_fecha": "2026-11-28"
     },
     {
+      "ticker": "ZW=F",
+      "nombre": "Futuros de Trigo",
+      "teatro": "Rusia–Ucrania",
+      "conflicto": "Rusia - Ucrania",
+      "veces": 19,
+      "ultima_fecha": "2026-12-03"
+    },
+    {
+      "ticker": "BZ=F",
+      "nombre": "Petróleo Brent",
+      "teatro": "Rusia–Ucrania",
+      "conflicto": "Rusia - Ucrania",
+      "veces": 18,
+      "ultima_fecha": "2026-12-03"
+    },
+    {
       "ticker": "GC=F",
       "nombre": "Futuros de Oro",
       "teatro": "Complejo Israel–Irán",
@@ -56,22 +72,6 @@
       "conflicto": "China - Taiwán",
       "veces": 18,
       "ultima_fecha": "2026-11-21"
-    },
-    {
-      "ticker": "ZW=F",
-      "nombre": "Futuros de Trigo",
-      "teatro": "Rusia–Ucrania",
-      "conflicto": "Rusia - Ucrania",
-      "veces": 18,
-      "ultima_fecha": "2026-12-02"
-    },
-    {
-      "ticker": "BZ=F",
-      "nombre": "Petróleo Brent",
-      "teatro": "Rusia–Ucrania",
-      "conflicto": "Rusia - Ucrania",
-      "veces": 17,
-      "ultima_fecha": "2026-12-01"
     },
     {
       "ticker": "ESLT",
@@ -290,12 +290,28 @@
       "ultima_fecha": "2026-11-19"
     },
     {
+      "ticker": "CHKP",
+      "nombre": "Check Point Software",
+      "teatro": "Complejo Israel–Irán",
+      "conflicto": "Irán–Israel–EE.UU.",
+      "veces": 12,
+      "ultima_fecha": "2026-12-03"
+    },
+    {
       "ticker": "CL=F",
       "nombre": "Petróleo WTI",
       "teatro": "Complejo Israel–Irán",
       "conflicto": "Irán–Israel–EE.UU.",
       "veces": 12,
       "ultima_fecha": "2026-11-10"
+    },
+    {
+      "ticker": "EC",
+      "nombre": "Ecopetrol",
+      "teatro": "Américas",
+      "conflicto": "Colombia",
+      "veces": 12,
+      "ultima_fecha": "2026-12-03"
     },
     {
       "ticker": "FRO",
@@ -322,20 +338,20 @@
       "ultima_fecha": "2026-11-20"
     },
     {
+      "ticker": "PANW",
+      "nombre": "Palo Alto Networks",
+      "teatro": "Complejo Israel–Irán",
+      "conflicto": "Irán–Israel–EE.UU.",
+      "veces": 12,
+      "ultima_fecha": "2026-12-03"
+    },
+    {
       "ticker": "ATI",
       "nombre": "ATI Inc",
       "teatro": "Rusia–Ucrania",
       "conflicto": "Rusia - Ucrania",
       "veces": 11,
       "ultima_fecha": "2026-10-31"
-    },
-    {
-      "ticker": "CHKP",
-      "nombre": "Check Point Software",
-      "teatro": "Complejo Israel–Irán",
-      "conflicto": "Irán–Israel–EE.UU.",
-      "veces": 11,
-      "ultima_fecha": "2026-11-04"
     },
     {
       "ticker": "E",
@@ -346,12 +362,12 @@
       "ultima_fecha": "2026-11-19"
     },
     {
-      "ticker": "EC",
-      "nombre": "Ecopetrol",
-      "teatro": "Américas",
-      "conflicto": "Colombia",
+      "ticker": "NOC",
+      "nombre": "Northrop Grumman",
+      "teatro": "Indo-Pacífico",
+      "conflicto": "China - Taiwán",
       "veces": 11,
-      "ultima_fecha": "2026-11-20"
+      "ultima_fecha": "2026-12-03"
     },
     {
       "ticker": "NVDA",
@@ -360,14 +376,6 @@
       "conflicto": "China - Taiwán",
       "veces": 11,
       "ultima_fecha": "2026-11-24"
-    },
-    {
-      "ticker": "PANW",
-      "nombre": "Palo Alto Networks",
-      "teatro": "Complejo Israel–Irán",
-      "conflicto": "Irán–Israel–EE.UU.",
-      "veces": 11,
-      "ultima_fecha": "2026-12-01"
     },
     {
       "ticker": "RTX",
@@ -384,14 +392,6 @@
       "conflicto": "Irán–Israel–EE.UU.",
       "veces": 11,
       "ultima_fecha": "2026-12-01"
-    },
-    {
-      "ticker": "NOC",
-      "nombre": "Northrop Grumman",
-      "teatro": "Indo-Pacífico",
-      "conflicto": "China - Taiwán",
-      "veces": 10,
-      "ultima_fecha": "2026-10-22"
     },
     {
       "ticker": "AAPL",
@@ -451,6 +451,75 @@
     }
   ],
   "dias": [
+    {
+      "fecha": "2026-12-03",
+      "actualizado_utc": "2026-12-03 21:24:11 UTC",
+      "senales": [
+        {
+          "ticker": "ZW=F",
+          "nombre": "Futuros de Trigo",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": 4.43,
+          "var_30d_pct": -1.71,
+          "z_score": 2.9
+        },
+        {
+          "ticker": "CHKP",
+          "nombre": "Check Point Software",
+          "teatro": "Complejo Israel–Irán",
+          "conflicto": "Irán–Israel–EE.UU.",
+          "var_1d_pct": 8.3,
+          "var_30d_pct": 23.9,
+          "z_score": 2.88
+        },
+        {
+          "ticker": "ZC=F",
+          "nombre": "Futuros de Maíz",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": 3.51,
+          "var_30d_pct": 5.03,
+          "z_score": 2.86
+        },
+        {
+          "ticker": "PANW",
+          "nombre": "Palo Alto Networks",
+          "teatro": "Complejo Israel–Irán",
+          "conflicto": "Irán–Israel–EE.UU.",
+          "var_1d_pct": 14.17,
+          "var_30d_pct": 31.9,
+          "z_score": 2.83
+        },
+        {
+          "ticker": "NOC",
+          "nombre": "Northrop Grumman",
+          "teatro": "Indo-Pacífico",
+          "conflicto": "China - Taiwán",
+          "var_1d_pct": 3.54,
+          "var_30d_pct": 6.89,
+          "z_score": 2.09
+        },
+        {
+          "ticker": "EC",
+          "nombre": "Ecopetrol",
+          "teatro": "Américas",
+          "conflicto": "Colombia",
+          "var_1d_pct": -5.34,
+          "var_30d_pct": -21.77,
+          "z_score": -1.99
+        },
+        {
+          "ticker": "BZ=F",
+          "nombre": "Petróleo Brent",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": -5.5,
+          "var_30d_pct": -13.04,
+          "z_score": -1.55
+        }
+      ]
+    },
     {
       "fecha": "2026-12-02",
       "actualizado_utc": "2026-12-02 17:19:00 UTC",
