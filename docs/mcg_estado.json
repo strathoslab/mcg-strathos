@@ -2,7 +2,7 @@
   "meta": {
     "producto": "Monitor de Conflictos Geopolíticos (MCG)",
     "organizacion": "Strathos Lab",
-    "actualizado_utc": "2026-12-03 21:24:11 UTC",
+    "actualizado_utc": "2026-12-04 10:58:08 UTC",
     "fuente_precios": "Yahoo Finance vía yfinance",
     "encuadre": "Monitor de exposición. Registra movimientos de activos mapeados a conflictos. No establece causalidad entre el conflicto y el movimiento de precio.",
     "umbral_senal_sigma": 1.5,
@@ -11,15 +11,6 @@
     "tickers_sin_datos": []
   },
   "senales": [
-    {
-      "ticker": "ZW=F",
-      "nombre": "Futuros de Trigo",
-      "teatro": "Rusia–Ucrania",
-      "conflicto": "Rusia - Ucrania",
-      "var_1d_pct": 4.43,
-      "var_30d_pct": -1.71,
-      "z_score": 2.9
-    },
     {
       "ticker": "CHKP",
       "nombre": "Check Point Software",
@@ -30,15 +21,6 @@
       "z_score": 2.88
     },
     {
-      "ticker": "ZC=F",
-      "nombre": "Futuros de Maíz",
-      "teatro": "Rusia–Ucrania",
-      "conflicto": "Rusia - Ucrania",
-      "var_1d_pct": 3.51,
-      "var_30d_pct": 5.03,
-      "z_score": 2.86
-    },
-    {
       "ticker": "PANW",
       "nombre": "Palo Alto Networks",
       "teatro": "Complejo Israel–Irán",
@@ -46,6 +28,24 @@
       "var_1d_pct": 14.17,
       "var_30d_pct": 31.9,
       "z_score": 2.83
+    },
+    {
+      "ticker": "ZW=F",
+      "nombre": "Futuros de Trigo",
+      "teatro": "Rusia–Ucrania",
+      "conflicto": "Rusia - Ucrania",
+      "var_1d_pct": 4.23,
+      "var_30d_pct": -2.21,
+      "z_score": 2.8
+    },
+    {
+      "ticker": "ZC=F",
+      "nombre": "Futuros de Maíz",
+      "teatro": "Rusia–Ucrania",
+      "conflicto": "Rusia - Ucrania",
+      "var_1d_pct": 2.44,
+      "var_30d_pct": 3.77,
+      "z_score": 2.16
     },
     {
       "ticker": "NOC",
@@ -66,13 +66,13 @@
       "z_score": -1.99
     },
     {
-      "ticker": "BZ=F",
-      "nombre": "Petróleo Brent",
-      "teatro": "Rusia–Ucrania",
-      "conflicto": "Rusia - Ucrania",
-      "var_1d_pct": -5.5,
-      "var_30d_pct": -13.04,
-      "z_score": -1.55
+      "ticker": "ALI=F",
+      "nombre": "Futuros de Aluminio",
+      "teatro": "Complejo Israel–Irán",
+      "conflicto": "Irán–Israel–EE.UU.",
+      "var_1d_pct": -2.5,
+      "var_30d_pct": -12.09,
+      "z_score": -1.51
     }
   ],
   "teatros": [
@@ -213,17 +213,17 @@
               "recurso": "Café",
               "justificacion": "Disrupción logística por control territorial en zonas productoras.",
               "datos": {
-                "precio": 270.6,
-                "var_1d_pct": 0.09,
-                "var_7d_pct": -1.83,
-                "var_30d_pct": -4.7,
-                "var_90d_pct": -16.57,
-                "volatilidad_30d_anualizada_pct": 28.92,
-                "z_score_ultimo_dia": 0.05,
-                "pos_rango_52s_pct": 15.6,
+                "precio": 270.05,
+                "var_1d_pct": -1.92,
+                "var_7d_pct": -3.85,
+                "var_30d_pct": -3.47,
+                "var_90d_pct": -16.72,
+                "volatilidad_30d_anualizada_pct": 29.92,
+                "z_score_ultimo_dia": -1.02,
+                "pos_rango_52s_pct": 15.3,
                 "minimo_52s": 244.4,
                 "maximo_52s": 411.95,
-                "ultima_fecha": "2026-12-03"
+                "ultima_fecha": "2026-12-04"
               },
               "estado_dato": "ok"
             }
@@ -346,17 +346,17 @@
               "recurso": "Petróleo crudo",
               "justificacion": "Paso clave por el Estrecho de Ormuz (20% del crudo mundial).",
               "datos": {
-                "precio": 90.09,
-                "var_1d_pct": -5.5,
-                "var_7d_pct": -4.78,
-                "var_30d_pct": -13.04,
-                "var_90d_pct": -5.68,
-                "volatilidad_30d_anualizada_pct": 56.2,
-                "z_score_ultimo_dia": -1.55,
-                "pos_rango_52s_pct": 52.4,
+                "precio": 90.85,
+                "var_1d_pct": -2.25,
+                "var_7d_pct": -4.81,
+                "var_30d_pct": -3.98,
+                "var_90d_pct": -5.64,
+                "volatilidad_30d_anualizada_pct": 53.11,
+                "z_score_ultimo_dia": -0.67,
+                "pos_rango_52s_pct": 53.7,
                 "minimo_52s": 58.92,
                 "maximo_52s": 118.35,
-                "ultima_fecha": "2026-12-03"
+                "ultima_fecha": "2026-12-04"
               },
               "estado_dato": "ok"
             },
@@ -368,17 +368,17 @@
               "recurso": "Petróleo crudo (WTI)",
               "justificacion": "Referencia estadounidense sensible a la escalada regional.",
               "datos": {
-                "precio": 84.27,
-                "var_1d_pct": -3.13,
-                "var_7d_pct": 0.71,
-                "var_30d_pct": -12.3,
-                "var_90d_pct": -7.7,
-                "volatilidad_30d_anualizada_pct": 49.12,
-                "z_score_ultimo_dia": -1.01,
-                "pos_rango_52s_pct": 50.3,
+                "precio": 82.67,
+                "var_1d_pct": -2.0,
+                "var_7d_pct": -0.49,
+                "var_30d_pct": -6.18,
+                "var_90d_pct": -9.63,
+                "volatilidad_30d_anualizada_pct": 48.54,
+                "z_score_ultimo_dia": -0.66,
+                "pos_rango_52s_pct": 47.5,
                 "minimo_52s": 55.27,
                 "maximo_52s": 112.95,
-                "ultima_fecha": "2026-12-03"
+                "ultima_fecha": "2026-12-04"
               },
               "estado_dato": "ok"
             },
@@ -390,17 +390,17 @@
               "recurso": "GNL",
               "justificacion": "Riesgo de disrupción en envíos desde Medio Oriente (Qatar).",
               "datos": {
-                "precio": 3.69,
-                "var_1d_pct": 3.89,
-                "var_7d_pct": 12.88,
-                "var_30d_pct": 27.46,
-                "var_90d_pct": 26.67,
-                "volatilidad_30d_anualizada_pct": 58.18,
-                "z_score_ultimo_dia": 1.06,
-                "pos_rango_52s_pct": 23.6,
+                "precio": 3.65,
+                "var_1d_pct": -0.11,
+                "var_7d_pct": 4.7,
+                "var_30d_pct": 23.52,
+                "var_90d_pct": 22.86,
+                "volatilidad_30d_anualizada_pct": 57.9,
+                "z_score_ultimo_dia": -0.03,
+                "pos_rango_52s_pct": 22.9,
                 "minimo_52s": 2.52,
                 "maximo_52s": 7.46,
-                "ultima_fecha": "2026-12-03"
+                "ultima_fecha": "2026-12-04"
               },
               "estado_dato": "ok"
             },
@@ -434,17 +434,17 @@
               "recurso": "Aluminio",
               "justificacion": "El Golfo Pérsico produce cerca del 10% mundial, intensivo en energía.",
               "datos": {
-                "precio": 2876.25,
-                "var_1d_pct": 0.17,
-                "var_7d_pct": 1.9,
-                "var_30d_pct": -11.1,
-                "var_90d_pct": -16.94,
-                "volatilidad_30d_anualizada_pct": 24.55,
-                "z_score_ultimo_dia": 0.11,
-                "pos_rango_52s_pct": 7.9,
+                "precio": 2860.25,
+                "var_1d_pct": -2.5,
+                "var_7d_pct": 1.35,
+                "var_30d_pct": -12.09,
+                "var_90d_pct": -16.84,
+                "volatilidad_30d_anualizada_pct": 26.27,
+                "z_score_ultimo_dia": -1.51,
+                "pos_rango_52s_pct": 6.8,
                 "minimo_52s": 2763.5,
                 "maximo_52s": 4195.0,
-                "ultima_fecha": "2026-12-03"
+                "ultima_fecha": "2026-12-04"
               },
               "estado_dato": "ok"
             },
@@ -588,17 +588,17 @@
               "recurso": "Capital seguro",
               "justificacion": "Refugio histórico ante escalada regional a gran escala.",
               "datos": {
-                "precio": 3763.7,
-                "var_1d_pct": 2.29,
-                "var_7d_pct": 6.45,
-                "var_30d_pct": -4.48,
-                "var_90d_pct": -17.1,
-                "volatilidad_30d_anualizada_pct": 32.39,
-                "z_score_ultimo_dia": 1.12,
-                "pos_rango_52s_pct": 13.8,
+                "precio": 3667.6,
+                "var_1d_pct": -2.74,
+                "var_7d_pct": 0.77,
+                "var_30d_pct": -9.95,
+                "var_90d_pct": -18.07,
+                "volatilidad_30d_anualizada_pct": 32.86,
+                "z_score_ultimo_dia": -1.32,
+                "pos_rango_52s_pct": 8.4,
                 "minimo_52s": 3515.4,
                 "maximo_52s": 5318.4,
-                "ultima_fecha": "2026-12-03"
+                "ultima_fecha": "2026-12-04"
               },
               "estado_dato": "ok"
             },
@@ -907,17 +907,17 @@
               "recurso": "Moneda de refugio",
               "justificacion": "Activo de refugio en Asia ante inestabilidad militar en el Indopacífico.",
               "datos": {
-                "precio": 160.87,
-                "var_1d_pct": 0.1,
-                "var_7d_pct": 1.04,
-                "var_30d_pct": 1.52,
-                "var_90d_pct": 2.99,
-                "volatilidad_30d_anualizada_pct": 5.56,
-                "z_score_ultimo_dia": 0.29,
-                "pos_rango_52s_pct": 73.8,
+                "precio": 161.07,
+                "var_1d_pct": 0.31,
+                "var_7d_pct": 1.13,
+                "var_30d_pct": 1.72,
+                "var_90d_pct": 4.69,
+                "volatilidad_30d_anualizada_pct": 4.56,
+                "z_score_ultimo_dia": 1.07,
+                "pos_rango_52s_pct": 75.5,
                 "minimo_52s": 152.45,
                 "maximo_52s": 163.86,
-                "ultima_fecha": "2026-12-03"
+                "ultima_fecha": "2026-12-04"
               },
               "estado_dato": "ok"
             }
@@ -935,14 +935,14 @@
               "recurso": "Transporte de contenedores",
               "justificacion": "Naviera de referencia global: su ruta Asia-Europa atraviesa el paso en disputa.",
               "datos": {
-                "precio": 15.2,
-                "var_1d_pct": -0.13,
-                "var_7d_pct": 9.51,
-                "var_30d_pct": -9.69,
-                "var_90d_pct": -9.36,
-                "volatilidad_30d_anualizada_pct": 37.9,
-                "z_score_ultimo_dia": -0.06,
-                "pos_rango_52s_pct": 60.6,
+                "precio": 15.19,
+                "var_1d_pct": -0.2,
+                "var_7d_pct": 9.44,
+                "var_30d_pct": -9.74,
+                "var_90d_pct": -9.42,
+                "volatilidad_30d_anualizada_pct": 37.89,
+                "z_score_ultimo_dia": -0.08,
+                "pos_rango_52s_pct": 60.4,
                 "minimo_52s": 9.97,
                 "maximo_52s": 18.61,
                 "ultima_fecha": "2026-12-03"
@@ -990,17 +990,17 @@
               "recurso": "Petróleo crudo",
               "justificacion": "Referencia global afectada por sanciones a Rusia.",
               "datos": {
-                "precio": 90.09,
-                "var_1d_pct": -5.5,
-                "var_7d_pct": -4.78,
-                "var_30d_pct": -13.04,
-                "var_90d_pct": -5.68,
-                "volatilidad_30d_anualizada_pct": 56.2,
-                "z_score_ultimo_dia": -1.55,
-                "pos_rango_52s_pct": 52.4,
+                "precio": 90.85,
+                "var_1d_pct": -2.25,
+                "var_7d_pct": -4.81,
+                "var_30d_pct": -3.98,
+                "var_90d_pct": -5.64,
+                "volatilidad_30d_anualizada_pct": 53.11,
+                "z_score_ultimo_dia": -0.67,
+                "pos_rango_52s_pct": 53.7,
                 "minimo_52s": 58.92,
                 "maximo_52s": 118.35,
-                "ultima_fecha": "2026-12-03"
+                "ultima_fecha": "2026-12-04"
               },
               "estado_dato": "ok"
             },
@@ -1012,17 +1012,17 @@
               "recurso": "Gas natural",
               "justificacion": "Referencia clave para el suministro europeo.",
               "datos": {
-                "precio": 3.69,
-                "var_1d_pct": 3.89,
-                "var_7d_pct": 12.88,
-                "var_30d_pct": 27.46,
-                "var_90d_pct": 26.67,
-                "volatilidad_30d_anualizada_pct": 58.18,
-                "z_score_ultimo_dia": 1.06,
-                "pos_rango_52s_pct": 23.6,
+                "precio": 3.65,
+                "var_1d_pct": -0.11,
+                "var_7d_pct": 4.7,
+                "var_30d_pct": 23.52,
+                "var_90d_pct": 22.86,
+                "volatilidad_30d_anualizada_pct": 57.9,
+                "z_score_ultimo_dia": -0.03,
+                "pos_rango_52s_pct": 22.9,
                 "minimo_52s": 2.52,
                 "maximo_52s": 7.46,
-                "ultima_fecha": "2026-12-03"
+                "ultima_fecha": "2026-12-04"
               },
               "estado_dato": "ok"
             },
@@ -1078,17 +1078,17 @@
               "recurso": "Trigo",
               "justificacion": "Interrupciones en el granero del mundo y rutas marítimas.",
               "datos": {
-                "precio": 589.5,
-                "var_1d_pct": 4.43,
-                "var_7d_pct": 4.24,
-                "var_30d_pct": -1.71,
-                "var_90d_pct": -19.9,
-                "volatilidad_30d_anualizada_pct": 24.27,
-                "z_score_ultimo_dia": 2.9,
-                "pos_rango_52s_pct": 31.9,
+                "precio": 585.25,
+                "var_1d_pct": 4.23,
+                "var_7d_pct": 3.31,
+                "var_30d_pct": -2.21,
+                "var_90d_pct": -18.26,
+                "volatilidad_30d_anualizada_pct": 23.94,
+                "z_score_ultimo_dia": 2.8,
+                "pos_rango_52s_pct": 30.3,
                 "minimo_52s": 506.25,
                 "maximo_52s": 767.0,
-                "ultima_fecha": "2026-12-03"
+                "ultima_fecha": "2026-12-04"
               },
               "estado_dato": "ok"
             },
@@ -1100,17 +1100,17 @@
               "recurso": "Maíz",
               "justificacion": "Caída de exportaciones desde el Mar Negro.",
               "datos": {
-                "precio": 464.75,
-                "var_1d_pct": 3.51,
-                "var_7d_pct": 5.69,
-                "var_30d_pct": 5.03,
-                "var_90d_pct": -9.8,
-                "volatilidad_30d_anualizada_pct": 19.48,
-                "z_score_ultimo_dia": 2.86,
-                "pos_rango_52s_pct": 44.5,
+                "precio": 461.0,
+                "var_1d_pct": 2.44,
+                "var_7d_pct": 3.19,
+                "var_30d_pct": 3.77,
+                "var_90d_pct": -9.96,
+                "volatilidad_30d_anualizada_pct": 17.94,
+                "z_score_ultimo_dia": 2.16,
+                "pos_rango_52s_pct": 41.8,
                 "minimo_52s": 402.0,
                 "maximo_52s": 543.0,
-                "ultima_fecha": "2026-12-03"
+                "ultima_fecha": "2026-12-04"
               },
               "estado_dato": "ok"
             },
@@ -1166,17 +1166,17 @@
               "recurso": "Paladio",
               "justificacion": "Rusia concentra cerca del 40% de la producción mundial.",
               "datos": {
-                "precio": 948.0,
-                "var_1d_pct": -1.48,
-                "var_7d_pct": 14.07,
-                "var_30d_pct": 1.94,
-                "var_90d_pct": -33.52,
-                "volatilidad_30d_anualizada_pct": 53.58,
-                "z_score_ultimo_dia": -0.44,
-                "pos_rango_52s_pct": 8.7,
+                "precio": 929.5,
+                "var_1d_pct": -1.39,
+                "var_7d_pct": 5.77,
+                "var_30d_pct": -7.03,
+                "var_90d_pct": -33.13,
+                "volatilidad_30d_anualizada_pct": 53.2,
+                "z_score_ultimo_dia": -0.41,
+                "pos_rango_52s_pct": 7.3,
                 "minimo_52s": 831.1,
                 "maximo_52s": 2169.9,
-                "ultima_fecha": "2026-12-03"
+                "ultima_fecha": "2026-12-04"
               },
               "estado_dato": "ok"
             },
@@ -1254,17 +1254,17 @@
               "recurso": "Armamento Europa",
               "justificacion": "Rearme alemán y provisión de blindados y munición pesada.",
               "datos": {
-                "precio": 765.4,
-                "var_1d_pct": -0.48,
-                "var_7d_pct": -0.04,
-                "var_30d_pct": -23.72,
-                "var_90d_pct": -25.02,
-                "volatilidad_30d_anualizada_pct": 62.11,
-                "z_score_ultimo_dia": -0.12,
-                "pos_rango_52s_pct": 6.0,
+                "precio": 791.7,
+                "var_1d_pct": 3.44,
+                "var_7d_pct": 0.08,
+                "var_30d_pct": -5.92,
+                "var_90d_pct": -24.73,
+                "volatilidad_30d_anualizada_pct": 63.26,
+                "z_score_ultimo_dia": 0.86,
+                "pos_rango_52s_pct": 8.1,
                 "minimo_52s": 693.4,
                 "maximo_52s": 1901.0,
-                "ultima_fecha": "2026-12-03"
+                "ultima_fecha": "2026-12-04"
               },
               "estado_dato": "ok"
             },
@@ -1298,17 +1298,17 @@
               "recurso": "Soja",
               "justificacion": "Completa el complejo de granos afectado por la interrupción de exportaciones del Mar Negro.",
               "datos": {
-                "precio": 1260.25,
-                "var_1d_pct": -1.02,
-                "var_7d_pct": 1.31,
-                "var_30d_pct": 4.76,
-                "var_90d_pct": -3.52,
-                "volatilidad_30d_anualizada_pct": 16.76,
-                "z_score_ultimo_dia": -0.97,
-                "pos_rango_52s_pct": 77.8,
+                "precio": 1249.25,
+                "var_1d_pct": -1.01,
+                "var_7d_pct": -1.34,
+                "var_30d_pct": 4.69,
+                "var_90d_pct": -3.44,
+                "volatilidad_30d_anualizada_pct": 16.87,
+                "z_score_ultimo_dia": -0.95,
+                "pos_rango_52s_pct": 74.2,
                 "minimo_52s": 1023.25,
                 "maximo_52s": 1328.0,
-                "ultima_fecha": "2026-12-03"
+                "ultima_fecha": "2026-12-04"
               },
               "estado_dato": "ok"
             },
