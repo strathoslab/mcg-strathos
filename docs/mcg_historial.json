@@ -2,10 +2,10 @@
   "meta": {
     "producto": "Monitor de Conflictos Geopolíticos (MCG) — historial de señales",
     "organizacion": "Strathos Lab",
-    "actualizado_utc": "2026-12-04 10:58:08 UTC",
-    "dias_registrados": 100,
+    "actualizado_utc": "2026-12-05 03:27:57 UTC",
+    "dias_registrados": 101,
     "desde": "2026-07-15",
-    "hasta": "2026-12-04",
+    "hasta": "2026-12-05",
     "encuadre": "Registro histórico de movimientos fuera de rango. La recurrencia indica persistencia de tensión en un activo, no causalidad respecto del conflicto."
   },
   "recurrentes": [
@@ -14,16 +14,16 @@
       "nombre": "Futuros de Maíz",
       "teatro": "Rusia–Ucrania",
       "conflicto": "Rusia - Ucrania",
-      "veces": 55,
-      "ultima_fecha": "2026-12-04"
+      "veces": 56,
+      "ultima_fecha": "2026-12-05"
     },
     {
       "ticker": "KC=F",
       "nombre": "Futuros de Café (Arábica)",
       "teatro": "Américas",
       "conflicto": "Colombia",
-      "veces": 30,
-      "ultima_fecha": "2026-11-25"
+      "veces": 31,
+      "ultima_fecha": "2026-12-05"
     },
     {
       "ticker": "ALI=F",
@@ -46,8 +46,8 @@
       "nombre": "Futuros de Trigo",
       "teatro": "Rusia–Ucrania",
       "conflicto": "Rusia - Ucrania",
-      "veces": 20,
-      "ultima_fecha": "2026-12-04"
+      "veces": 21,
+      "ultima_fecha": "2026-12-05"
     },
     {
       "ticker": "BZ=F",
@@ -451,6 +451,39 @@
     }
   ],
   "dias": [
+    {
+      "fecha": "2026-12-05",
+      "actualizado_utc": "2026-12-05 03:27:57 UTC",
+      "senales": [
+        {
+          "ticker": "ZW=F",
+          "nombre": "Futuros de Trigo",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": 3.83,
+          "var_30d_pct": -2.59,
+          "z_score": 2.61
+        },
+        {
+          "ticker": "ZC=F",
+          "nombre": "Futuros de Maíz",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": 2.22,
+          "var_30d_pct": 3.55,
+          "z_score": 1.99
+        },
+        {
+          "ticker": "KC=F",
+          "nombre": "Futuros de Café (Arábica)",
+          "teatro": "Américas",
+          "conflicto": "Colombia",
+          "var_1d_pct": -2.87,
+          "var_30d_pct": -4.4,
+          "z_score": -1.5
+        }
+      ]
+    },
     {
       "fecha": "2026-12-04",
       "actualizado_utc": "2026-12-04 10:58:08 UTC",
