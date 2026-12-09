@@ -2,10 +2,10 @@
   "meta": {
     "producto": "Monitor de Conflictos Geopolíticos (MCG) — historial de señales",
     "organizacion": "Strathos Lab",
-    "actualizado_utc": "2026-12-08 07:27:54 UTC",
-    "dias_registrados": 102,
+    "actualizado_utc": "2026-12-09 06:31:59 UTC",
+    "dias_registrados": 103,
     "desde": "2026-07-15",
-    "hasta": "2026-12-08",
+    "hasta": "2026-12-09",
     "encuadre": "Registro histórico de movimientos fuera de rango. La recurrencia indica persistencia de tensión en un activo, no causalidad respecto del conflicto."
   },
   "recurrentes": [
@@ -14,8 +14,8 @@
       "nombre": "Futuros de Maíz",
       "teatro": "Rusia–Ucrania",
       "conflicto": "Rusia - Ucrania",
-      "veces": 57,
-      "ultima_fecha": "2026-12-08"
+      "veces": 58,
+      "ultima_fecha": "2026-12-09"
     },
     {
       "ticker": "KC=F",
@@ -34,20 +34,20 @@
       "ultima_fecha": "2026-12-04"
     },
     {
+      "ticker": "ZW=F",
+      "nombre": "Futuros de Trigo",
+      "teatro": "Rusia–Ucrania",
+      "conflicto": "Rusia - Ucrania",
+      "veces": 23,
+      "ultima_fecha": "2026-12-09"
+    },
+    {
       "ticker": "NG=F",
       "nombre": "Gas Natural",
       "teatro": "Rusia–Ucrania",
       "conflicto": "Rusia - Ucrania",
       "veces": 22,
       "ultima_fecha": "2026-11-28"
-    },
-    {
-      "ticker": "ZW=F",
-      "nombre": "Futuros de Trigo",
-      "teatro": "Rusia–Ucrania",
-      "conflicto": "Rusia - Ucrania",
-      "veces": 22,
-      "ultima_fecha": "2026-12-08"
     },
     {
       "ticker": "BZ=F",
@@ -130,6 +130,14 @@
       "ultima_fecha": "2026-11-24"
     },
     {
+      "ticker": "JPY=X",
+      "nombre": "Yen Japonés",
+      "teatro": "Indo-Pacífico",
+      "conflicto": "China - Taiwán",
+      "veces": 15,
+      "ultima_fecha": "2026-12-09"
+    },
+    {
       "ticker": "AA",
       "nombre": "Alcoa Corp",
       "teatro": "Complejo Israel–Irán",
@@ -146,20 +154,20 @@
       "ultima_fecha": "2026-11-21"
     },
     {
+      "ticker": "CP",
+      "nombre": "Canadian Pacific Kansas City",
+      "teatro": "Américas",
+      "conflicto": "México",
+      "veces": 14,
+      "ultima_fecha": "2026-12-09"
+    },
+    {
       "ticker": "INSW",
       "nombre": "International Seaways",
       "teatro": "Complejo Israel–Irán",
       "conflicto": "Irán–Israel–EE.UU.",
       "veces": 14,
       "ultima_fecha": "2026-11-07"
-    },
-    {
-      "ticker": "JPY=X",
-      "nombre": "Yen Japonés",
-      "teatro": "Indo-Pacífico",
-      "conflicto": "China - Taiwán",
-      "veces": 14,
-      "ultima_fecha": "2026-12-02"
     },
     {
       "ticker": "PA=F",
@@ -232,14 +240,6 @@
       "conflicto": "Rep. Dem. del Congo",
       "veces": 13,
       "ultima_fecha": "2026-11-24"
-    },
-    {
-      "ticker": "CP",
-      "nombre": "Canadian Pacific Kansas City",
-      "teatro": "Américas",
-      "conflicto": "México",
-      "veces": 13,
-      "ultima_fecha": "2026-11-25"
     },
     {
       "ticker": "CVX",
@@ -451,6 +451,48 @@
     }
   ],
   "dias": [
+    {
+      "fecha": "2026-12-09",
+      "actualizado_utc": "2026-12-09 06:31:59 UTC",
+      "senales": [
+        {
+          "ticker": "ZW=F",
+          "nombre": "Futuros de Trigo",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": 4.97,
+          "var_30d_pct": -1.23,
+          "z_score": 3.16
+        },
+        {
+          "ticker": "ZC=F",
+          "nombre": "Futuros de Maíz",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": 3.6,
+          "var_30d_pct": 3.07,
+          "z_score": 2.9
+        },
+        {
+          "ticker": "JPY=X",
+          "nombre": "Yen Japonés",
+          "teatro": "Indo-Pacífico",
+          "conflicto": "China - Taiwán",
+          "var_1d_pct": 0.51,
+          "var_30d_pct": 2.0,
+          "z_score": 1.73
+        },
+        {
+          "ticker": "CP",
+          "nombre": "Canadian Pacific Kansas City",
+          "teatro": "Américas",
+          "conflicto": "México",
+          "var_1d_pct": -2.51,
+          "var_30d_pct": 0.05,
+          "z_score": -1.68
+        }
+      ]
+    },
     {
       "fecha": "2026-12-08",
       "actualizado_utc": "2026-12-08 07:27:54 UTC",
