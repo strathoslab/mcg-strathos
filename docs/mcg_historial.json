@@ -2,10 +2,10 @@
   "meta": {
     "producto": "Monitor de Conflictos Geopolíticos (MCG) — historial de señales",
     "organizacion": "Strathos Lab",
-    "actualizado_utc": "2026-12-09 06:31:59 UTC",
-    "dias_registrados": 103,
+    "actualizado_utc": "2026-12-10 10:15:00 UTC",
+    "dias_registrados": 104,
     "desde": "2026-07-15",
-    "hasta": "2026-12-09",
+    "hasta": "2026-12-10",
     "encuadre": "Registro histórico de movimientos fuera de rango. La recurrencia indica persistencia de tensión en un activo, no causalidad respecto del conflicto."
   },
   "recurrentes": [
@@ -14,8 +14,8 @@
       "nombre": "Futuros de Maíz",
       "teatro": "Rusia–Ucrania",
       "conflicto": "Rusia - Ucrania",
-      "veces": 58,
-      "ultima_fecha": "2026-12-09"
+      "veces": 59,
+      "ultima_fecha": "2026-12-10"
     },
     {
       "ticker": "KC=F",
@@ -30,16 +30,16 @@
       "nombre": "Futuros de Aluminio",
       "teatro": "Complejo Israel–Irán",
       "conflicto": "Irán–Israel–EE.UU.",
-      "veces": 23,
-      "ultima_fecha": "2026-12-04"
+      "veces": 24,
+      "ultima_fecha": "2026-12-10"
     },
     {
       "ticker": "ZW=F",
       "nombre": "Futuros de Trigo",
       "teatro": "Rusia–Ucrania",
       "conflicto": "Rusia - Ucrania",
-      "veces": 23,
-      "ultima_fecha": "2026-12-09"
+      "veces": 24,
+      "ultima_fecha": "2026-12-10"
     },
     {
       "ticker": "NG=F",
@@ -170,6 +170,14 @@
       "ultima_fecha": "2026-11-07"
     },
     {
+      "ticker": "LUG.TO",
+      "nombre": "Lundin Gold",
+      "teatro": "Américas",
+      "conflicto": "Ecuador",
+      "veces": 14,
+      "ultima_fecha": "2026-12-10"
+    },
+    {
       "ticker": "PA=F",
       "nombre": "Futuros de Paladio",
       "teatro": "Rusia–Ucrania",
@@ -280,14 +288,6 @@
       "conflicto": "Rusia - Ucrania",
       "veces": 13,
       "ultima_fecha": "2026-11-06"
-    },
-    {
-      "ticker": "LUG.TO",
-      "nombre": "Lundin Gold",
-      "teatro": "Américas",
-      "conflicto": "Ecuador",
-      "veces": 13,
-      "ultima_fecha": "2026-11-24"
     },
     {
       "ticker": "PANW",
@@ -451,6 +451,48 @@
     }
   ],
   "dias": [
+    {
+      "fecha": "2026-12-10",
+      "actualizado_utc": "2026-12-10 10:15:00 UTC",
+      "senales": [
+        {
+          "ticker": "ZW=F",
+          "nombre": "Futuros de Trigo",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": 6.26,
+          "var_30d_pct": -3.29,
+          "z_score": 3.57
+        },
+        {
+          "ticker": "ZC=F",
+          "nombre": "Futuros de Maíz",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": 3.19,
+          "var_30d_pct": 0.95,
+          "z_score": 2.66
+        },
+        {
+          "ticker": "ALI=F",
+          "nombre": "Futuros de Aluminio",
+          "teatro": "Complejo Israel–Irán",
+          "conflicto": "Irán–Israel–EE.UU.",
+          "var_1d_pct": -3.46,
+          "var_30d_pct": -12.22,
+          "z_score": -2.1
+        },
+        {
+          "ticker": "LUG.TO",
+          "nombre": "Lundin Gold",
+          "teatro": "Américas",
+          "conflicto": "Ecuador",
+          "var_1d_pct": 6.22,
+          "var_30d_pct": 7.91,
+          "z_score": 1.83
+        }
+      ]
+    },
     {
       "fecha": "2026-12-09",
       "actualizado_utc": "2026-12-09 06:31:59 UTC",
