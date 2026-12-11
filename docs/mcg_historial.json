@@ -2,10 +2,10 @@
   "meta": {
     "producto": "Monitor de Conflictos Geopolíticos (MCG) — historial de señales",
     "organizacion": "Strathos Lab",
-    "actualizado_utc": "2026-12-10 10:15:00 UTC",
-    "dias_registrados": 104,
+    "actualizado_utc": "2026-12-11 11:27:22 UTC",
+    "dias_registrados": 105,
     "desde": "2026-07-15",
-    "hasta": "2026-12-10",
+    "hasta": "2026-12-11",
     "encuadre": "Registro histórico de movimientos fuera de rango. La recurrencia indica persistencia de tensión en un activo, no causalidad respecto del conflicto."
   },
   "recurrentes": [
@@ -14,8 +14,8 @@
       "nombre": "Futuros de Maíz",
       "teatro": "Rusia–Ucrania",
       "conflicto": "Rusia - Ucrania",
-      "veces": 59,
-      "ultima_fecha": "2026-12-10"
+      "veces": 60,
+      "ultima_fecha": "2026-12-11"
     },
     {
       "ticker": "KC=F",
@@ -30,16 +30,16 @@
       "nombre": "Futuros de Aluminio",
       "teatro": "Complejo Israel–Irán",
       "conflicto": "Irán–Israel–EE.UU.",
-      "veces": 24,
-      "ultima_fecha": "2026-12-10"
+      "veces": 25,
+      "ultima_fecha": "2026-12-11"
     },
     {
       "ticker": "ZW=F",
       "nombre": "Futuros de Trigo",
       "teatro": "Rusia–Ucrania",
       "conflicto": "Rusia - Ucrania",
-      "veces": 24,
-      "ultima_fecha": "2026-12-10"
+      "veces": 25,
+      "ultima_fecha": "2026-12-11"
     },
     {
       "ticker": "NG=F",
@@ -54,8 +54,8 @@
       "nombre": "Petróleo Brent",
       "teatro": "Rusia–Ucrania",
       "conflicto": "Rusia - Ucrania",
-      "veces": 18,
-      "ultima_fecha": "2026-12-03"
+      "veces": 19,
+      "ultima_fecha": "2026-12-11"
     },
     {
       "ticker": "GC=F",
@@ -82,6 +82,22 @@
       "ultima_fecha": "2026-11-18"
     },
     {
+      "ticker": "EWW",
+      "nombre": "iShares MSCI Mexico ETF",
+      "teatro": "Américas",
+      "conflicto": "México",
+      "veces": 17,
+      "ultima_fecha": "2026-12-11"
+    },
+    {
+      "ticker": "GLNCY",
+      "nombre": "Glencore ADR",
+      "teatro": "África de Recursos Críticos",
+      "conflicto": "Rep. Dem. del Congo",
+      "veces": 17,
+      "ultima_fecha": "2026-12-11"
+    },
+    {
       "ticker": "ADM",
       "nombre": "Archer-Daniels-Midland",
       "teatro": "Rusia–Ucrania",
@@ -98,28 +114,20 @@
       "ultima_fecha": "2026-11-24"
     },
     {
-      "ticker": "EWW",
-      "nombre": "iShares MSCI Mexico ETF",
-      "teatro": "Américas",
-      "conflicto": "México",
-      "veces": 16,
-      "ultima_fecha": "2026-11-27"
-    },
-    {
-      "ticker": "GLNCY",
-      "nombre": "Glencore ADR",
-      "teatro": "África de Recursos Críticos",
-      "conflicto": "Rep. Dem. del Congo",
-      "veces": 16,
-      "ultima_fecha": "2026-11-28"
-    },
-    {
       "ticker": "REMX",
       "nombre": "VanEck Rare Earth ETF",
       "teatro": "Indo-Pacífico",
       "conflicto": "China - Taiwán",
       "veces": 16,
       "ultima_fecha": "2026-11-24"
+    },
+    {
+      "ticker": "CP",
+      "nombre": "Canadian Pacific Kansas City",
+      "teatro": "Américas",
+      "conflicto": "México",
+      "veces": 15,
+      "ultima_fecha": "2026-12-11"
     },
     {
       "ticker": "EMB",
@@ -154,12 +162,12 @@
       "ultima_fecha": "2026-11-21"
     },
     {
-      "ticker": "CP",
-      "nombre": "Canadian Pacific Kansas City",
-      "teatro": "Américas",
-      "conflicto": "México",
+      "ticker": "COPX",
+      "nombre": "Global X Copper Miners ETF",
+      "teatro": "África de Recursos Críticos",
+      "conflicto": "Rep. Dem. del Congo",
       "veces": 14,
-      "ultima_fecha": "2026-12-09"
+      "ultima_fecha": "2026-12-11"
     },
     {
       "ticker": "INSW",
@@ -202,6 +210,14 @@
       "ultima_fecha": "2026-11-19"
     },
     {
+      "ticker": "URA",
+      "nombre": "Global X Uranium ETF",
+      "teatro": "África de Recursos Críticos",
+      "conflicto": "Níger",
+      "veces": 14,
+      "ultima_fecha": "2026-12-11"
+    },
+    {
       "ticker": "WU",
       "nombre": "Western Union",
       "teatro": "Américas",
@@ -242,12 +258,12 @@
       "ultima_fecha": "2026-12-04"
     },
     {
-      "ticker": "COPX",
-      "nombre": "Global X Copper Miners ETF",
-      "teatro": "África de Recursos Críticos",
-      "conflicto": "Rep. Dem. del Congo",
+      "ticker": "CL=F",
+      "nombre": "Petróleo WTI",
+      "teatro": "Complejo Israel–Irán",
+      "conflicto": "Irán–Israel–EE.UU.",
       "veces": 13,
-      "ultima_fecha": "2026-11-24"
+      "ultima_fecha": "2026-12-11"
     },
     {
       "ticker": "CVX",
@@ -298,28 +314,12 @@
       "ultima_fecha": "2026-12-04"
     },
     {
-      "ticker": "URA",
-      "nombre": "Global X Uranium ETF",
-      "teatro": "África de Recursos Críticos",
-      "conflicto": "Níger",
-      "veces": 13,
-      "ultima_fecha": "2026-11-28"
-    },
-    {
       "ticker": "CF",
       "nombre": "CF Industries",
       "teatro": "Complejo Israel–Irán",
       "conflicto": "Irán–Israel–EE.UU.",
       "veces": 12,
       "ultima_fecha": "2026-11-19"
-    },
-    {
-      "ticker": "CL=F",
-      "nombre": "Petróleo WTI",
-      "teatro": "Complejo Israel–Irán",
-      "conflicto": "Irán–Israel–EE.UU.",
-      "veces": 12,
-      "ultima_fecha": "2026-11-10"
     },
     {
       "ticker": "FRO",
@@ -398,16 +398,16 @@
       "nombre": "Apple",
       "teatro": "Indo-Pacífico",
       "conflicto": "China - Taiwán",
-      "veces": 9,
-      "ultima_fecha": "2026-11-06"
+      "veces": 10,
+      "ultima_fecha": "2026-12-11"
     },
     {
       "ticker": "AMKBY",
       "nombre": "A.P. Møller-Mærsk (ADR)",
       "teatro": "Indo-Pacífico",
       "conflicto": "Disputas marítimas",
-      "veces": 9,
-      "ultima_fecha": "2026-12-01"
+      "veces": 10,
+      "ultima_fecha": "2026-12-11"
     },
     {
       "ticker": "GIL",
@@ -451,6 +451,120 @@
     }
   ],
   "dias": [
+    {
+      "fecha": "2026-12-11",
+      "actualizado_utc": "2026-12-11 11:27:22 UTC",
+      "senales": [
+        {
+          "ticker": "ZW=F",
+          "nombre": "Futuros de Trigo",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": 4.48,
+          "var_30d_pct": -5.71,
+          "z_score": 2.91
+        },
+        {
+          "ticker": "ZC=F",
+          "nombre": "Futuros de Maíz",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": 3.71,
+          "var_30d_pct": -0.06,
+          "z_score": 2.87
+        },
+        {
+          "ticker": "EWW",
+          "nombre": "iShares MSCI Mexico ETF",
+          "teatro": "Américas",
+          "conflicto": "México",
+          "var_1d_pct": -3.73,
+          "var_30d_pct": -9.58,
+          "z_score": -2.59
+        },
+        {
+          "ticker": "ALI=F",
+          "nombre": "Futuros de Aluminio",
+          "teatro": "Complejo Israel–Irán",
+          "conflicto": "Irán–Israel–EE.UU.",
+          "var_1d_pct": -3.39,
+          "var_30d_pct": -13.93,
+          "z_score": -2.14
+        },
+        {
+          "ticker": "BZ=F",
+          "nombre": "Petróleo Brent",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": -7.3,
+          "var_30d_pct": -9.87,
+          "z_score": -2.1
+        },
+        {
+          "ticker": "CP",
+          "nombre": "Canadian Pacific Kansas City",
+          "teatro": "Américas",
+          "conflicto": "México",
+          "var_1d_pct": -3.21,
+          "var_30d_pct": -4.47,
+          "z_score": -2.07
+        },
+        {
+          "ticker": "AAPL",
+          "nombre": "Apple",
+          "teatro": "Indo-Pacífico",
+          "conflicto": "China - Taiwán",
+          "var_1d_pct": -3.08,
+          "var_30d_pct": -1.96,
+          "z_score": -1.85
+        },
+        {
+          "ticker": "CL=F",
+          "nombre": "Petróleo WTI",
+          "teatro": "Complejo Israel–Irán",
+          "conflicto": "Irán–Israel–EE.UU.",
+          "var_1d_pct": -5.52,
+          "var_30d_pct": -10.56,
+          "z_score": -1.84
+        },
+        {
+          "ticker": "AMKBY",
+          "nombre": "A.P. Møller-Mærsk (ADR)",
+          "teatro": "Indo-Pacífico",
+          "conflicto": "Disputas marítimas",
+          "var_1d_pct": -4.09,
+          "var_30d_pct": 5.32,
+          "z_score": -1.75
+        },
+        {
+          "ticker": "GLNCY",
+          "nombre": "Glencore ADR",
+          "teatro": "África de Recursos Críticos",
+          "conflicto": "Rep. Dem. del Congo",
+          "var_1d_pct": -4.49,
+          "var_30d_pct": -9.95,
+          "z_score": -1.72
+        },
+        {
+          "ticker": "COPX",
+          "nombre": "Global X Copper Miners ETF",
+          "teatro": "África de Recursos Críticos",
+          "conflicto": "Rep. Dem. del Congo",
+          "var_1d_pct": -5.76,
+          "var_30d_pct": -16.65,
+          "z_score": -1.62
+        },
+        {
+          "ticker": "URA",
+          "nombre": "Global X Uranium ETF",
+          "teatro": "África de Recursos Críticos",
+          "conflicto": "Níger",
+          "var_1d_pct": -5.32,
+          "var_30d_pct": -14.12,
+          "z_score": -1.54
+        }
+      ]
+    },
     {
       "fecha": "2026-12-10",
       "actualizado_utc": "2026-12-10 10:15:00 UTC",
