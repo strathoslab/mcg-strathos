@@ -2,10 +2,10 @@
   "meta": {
     "producto": "Monitor de Conflictos Geopolíticos (MCG) — historial de señales",
     "organizacion": "Strathos Lab",
-    "actualizado_utc": "2026-12-12 11:45:35 UTC",
-    "dias_registrados": 106,
+    "actualizado_utc": "2026-12-15 15:57:34 UTC",
+    "dias_registrados": 107,
     "desde": "2026-07-15",
-    "hasta": "2026-12-12",
+    "hasta": "2026-12-15",
     "encuadre": "Registro histórico de movimientos fuera de rango. La recurrencia indica persistencia de tensión en un activo, no causalidad respecto del conflicto."
   },
   "recurrentes": [
@@ -14,8 +14,8 @@
       "nombre": "Futuros de Maíz",
       "teatro": "Rusia–Ucrania",
       "conflicto": "Rusia - Ucrania",
-      "veces": 60,
-      "ultima_fecha": "2026-12-11"
+      "veces": 61,
+      "ultima_fecha": "2026-12-15"
     },
     {
       "ticker": "KC=F",
@@ -30,16 +30,16 @@
       "nombre": "Futuros de Aluminio",
       "teatro": "Complejo Israel–Irán",
       "conflicto": "Irán–Israel–EE.UU.",
-      "veces": 25,
-      "ultima_fecha": "2026-12-11"
+      "veces": 26,
+      "ultima_fecha": "2026-12-15"
     },
     {
       "ticker": "ZW=F",
       "nombre": "Futuros de Trigo",
       "teatro": "Rusia–Ucrania",
       "conflicto": "Rusia - Ucrania",
-      "veces": 25,
-      "ultima_fecha": "2026-12-11"
+      "veces": 26,
+      "ultima_fecha": "2026-12-15"
     },
     {
       "ticker": "NG=F",
@@ -82,6 +82,14 @@
       "ultima_fecha": "2026-11-18"
     },
     {
+      "ticker": "EWT",
+      "nombre": "iShares MSCI Taiwan ETF",
+      "teatro": "Indo-Pacífico",
+      "conflicto": "China - Taiwán",
+      "veces": 17,
+      "ultima_fecha": "2026-12-15"
+    },
+    {
       "ticker": "EWW",
       "nombre": "iShares MSCI Mexico ETF",
       "teatro": "Américas",
@@ -106,20 +114,20 @@
       "ultima_fecha": "2026-11-25"
     },
     {
-      "ticker": "EWT",
-      "nombre": "iShares MSCI Taiwan ETF",
-      "teatro": "Indo-Pacífico",
-      "conflicto": "China - Taiwán",
-      "veces": 16,
-      "ultima_fecha": "2026-11-24"
-    },
-    {
       "ticker": "REMX",
       "nombre": "VanEck Rare Earth ETF",
       "teatro": "Indo-Pacífico",
       "conflicto": "China - Taiwán",
       "veces": 16,
       "ultima_fecha": "2026-11-24"
+    },
+    {
+      "ticker": "TTE",
+      "nombre": "TotalEnergies",
+      "teatro": "África de Recursos Críticos",
+      "conflicto": "Mozambique (Cabo Delgado)",
+      "veces": 16,
+      "ultima_fecha": "2026-12-15"
     },
     {
       "ticker": "CP",
@@ -152,14 +160,6 @@
       "conflicto": "China - Taiwán",
       "veces": 15,
       "ultima_fecha": "2026-12-09"
-    },
-    {
-      "ticker": "TTE",
-      "nombre": "TotalEnergies",
-      "teatro": "África de Recursos Críticos",
-      "conflicto": "Mozambique (Cabo Delgado)",
-      "veces": 15,
-      "ultima_fecha": "2026-12-12"
     },
     {
       "ticker": "XOM",
@@ -208,6 +208,14 @@
       "conflicto": "Venezuela - Guyana",
       "veces": 14,
       "ultima_fecha": "2026-12-12"
+    },
+    {
+      "ticker": "FXI",
+      "nombre": "iShares China Large-Cap",
+      "teatro": "Indo-Pacífico",
+      "conflicto": "China - Taiwán",
+      "veces": 14,
+      "ultima_fecha": "2026-12-15"
     },
     {
       "ticker": "LUG.TO",
@@ -282,6 +290,14 @@
       "ultima_fecha": "2026-12-04"
     },
     {
+      "ticker": "E",
+      "nombre": "Eni SpA (ADR)",
+      "teatro": "África de Recursos Críticos",
+      "conflicto": "Mozambique (Cabo Delgado)",
+      "veces": 13,
+      "ultima_fecha": "2026-12-15"
+    },
+    {
       "ticker": "EC",
       "nombre": "Ecopetrol",
       "teatro": "Américas",
@@ -296,14 +312,6 @@
       "conflicto": "Irán–Israel–EE.UU.",
       "veces": 13,
       "ultima_fecha": "2026-12-12"
-    },
-    {
-      "ticker": "FXI",
-      "nombre": "iShares China Large-Cap",
-      "teatro": "Indo-Pacífico",
-      "conflicto": "China - Taiwán",
-      "veces": 13,
-      "ultima_fecha": "2026-11-28"
     },
     {
       "ticker": "LIT",
@@ -328,14 +336,6 @@
       "conflicto": "Irán–Israel–EE.UU.",
       "veces": 13,
       "ultima_fecha": "2026-12-04"
-    },
-    {
-      "ticker": "E",
-      "nombre": "Eni SpA (ADR)",
-      "teatro": "África de Recursos Críticos",
-      "conflicto": "Mozambique (Cabo Delgado)",
-      "veces": 12,
-      "ultima_fecha": "2026-12-12"
     },
     {
       "ticker": "MATX",
@@ -451,6 +451,75 @@
     }
   ],
   "dias": [
+    {
+      "fecha": "2026-12-15",
+      "actualizado_utc": "2026-12-15 15:57:34 UTC",
+      "senales": [
+        {
+          "ticker": "ALI=F",
+          "nombre": "Futuros de Aluminio",
+          "teatro": "Complejo Israel–Irán",
+          "conflicto": "Irán–Israel–EE.UU.",
+          "var_1d_pct": -6.75,
+          "var_30d_pct": -13.52,
+          "z_score": -3.54
+        },
+        {
+          "ticker": "ZW=F",
+          "nombre": "Futuros de Trigo",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": 5.06,
+          "var_30d_pct": -6.36,
+          "z_score": 3.14
+        },
+        {
+          "ticker": "ZC=F",
+          "nombre": "Futuros de Maíz",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": 3.7,
+          "var_30d_pct": -1.01,
+          "z_score": 2.85
+        },
+        {
+          "ticker": "EWT",
+          "nombre": "iShares MSCI Taiwan ETF",
+          "teatro": "Indo-Pacífico",
+          "conflicto": "China - Taiwán",
+          "var_1d_pct": -11.52,
+          "var_30d_pct": -26.79,
+          "z_score": -1.91
+        },
+        {
+          "ticker": "FXI",
+          "nombre": "iShares China Large-Cap",
+          "teatro": "Indo-Pacífico",
+          "conflicto": "China - Taiwán",
+          "var_1d_pct": -2.24,
+          "var_30d_pct": -9.3,
+          "z_score": -1.63
+        },
+        {
+          "ticker": "TTE",
+          "nombre": "TotalEnergies",
+          "teatro": "África de Recursos Críticos",
+          "conflicto": "Mozambique (Cabo Delgado)",
+          "var_1d_pct": -2.4,
+          "var_30d_pct": -12.53,
+          "z_score": -1.54
+        },
+        {
+          "ticker": "E",
+          "nombre": "Eni SpA (ADR)",
+          "teatro": "África de Recursos Críticos",
+          "conflicto": "Mozambique (Cabo Delgado)",
+          "var_1d_pct": -2.57,
+          "var_30d_pct": -12.87,
+          "z_score": -1.53
+        }
+      ]
+    },
     {
       "fecha": "2026-12-12",
       "actualizado_utc": "2026-12-12 11:45:35 UTC",
