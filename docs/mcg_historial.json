@@ -2,10 +2,10 @@
   "meta": {
     "producto": "Monitor de Conflictos Geopolíticos (MCG) — historial de señales",
     "organizacion": "Strathos Lab",
-    "actualizado_utc": "2026-12-15 15:57:34 UTC",
-    "dias_registrados": 107,
+    "actualizado_utc": "2026-12-16 09:43:58 UTC",
+    "dias_registrados": 108,
     "desde": "2026-07-15",
-    "hasta": "2026-12-15",
+    "hasta": "2026-12-16",
     "encuadre": "Registro histórico de movimientos fuera de rango. La recurrencia indica persistencia de tensión en un activo, no causalidad respecto del conflicto."
   },
   "recurrentes": [
@@ -30,8 +30,8 @@
       "nombre": "Futuros de Aluminio",
       "teatro": "Complejo Israel–Irán",
       "conflicto": "Irán–Israel–EE.UU.",
-      "veces": 26,
-      "ultima_fecha": "2026-12-15"
+      "veces": 27,
+      "ultima_fecha": "2026-12-16"
     },
     {
       "ticker": "ZW=F",
@@ -66,6 +66,14 @@
       "ultima_fecha": "2026-11-28"
     },
     {
+      "ticker": "GLNCY",
+      "nombre": "Glencore ADR",
+      "teatro": "África de Recursos Críticos",
+      "conflicto": "Rep. Dem. del Congo",
+      "veces": 18,
+      "ultima_fecha": "2026-12-16"
+    },
+    {
       "ticker": "MP",
       "nombre": "MP Materials",
       "teatro": "Indo-Pacífico",
@@ -98,20 +106,20 @@
       "ultima_fecha": "2026-12-11"
     },
     {
-      "ticker": "GLNCY",
-      "nombre": "Glencore ADR",
-      "teatro": "África de Recursos Críticos",
-      "conflicto": "Rep. Dem. del Congo",
-      "veces": 17,
-      "ultima_fecha": "2026-12-11"
-    },
-    {
       "ticker": "ADM",
       "nombre": "Archer-Daniels-Midland",
       "teatro": "Rusia–Ucrania",
       "conflicto": "Rusia - Ucrania",
       "veces": 16,
       "ultima_fecha": "2026-11-25"
+    },
+    {
+      "ticker": "INSW",
+      "nombre": "International Seaways",
+      "teatro": "Complejo Israel–Irán",
+      "conflicto": "Irán–Israel–EE.UU.",
+      "veces": 16,
+      "ultima_fecha": "2026-12-16"
     },
     {
       "ticker": "REMX",
@@ -146,20 +154,20 @@
       "ultima_fecha": "2026-11-24"
     },
     {
-      "ticker": "INSW",
-      "nombre": "International Seaways",
-      "teatro": "Complejo Israel–Irán",
-      "conflicto": "Irán–Israel–EE.UU.",
-      "veces": 15,
-      "ultima_fecha": "2026-12-12"
-    },
-    {
       "ticker": "JPY=X",
       "nombre": "Yen Japonés",
       "teatro": "Indo-Pacífico",
       "conflicto": "China - Taiwán",
       "veces": 15,
       "ultima_fecha": "2026-12-09"
+    },
+    {
+      "ticker": "WU",
+      "nombre": "Western Union",
+      "teatro": "Américas",
+      "conflicto": "Haití",
+      "veces": 15,
+      "ultima_fecha": "2026-12-16"
     },
     {
       "ticker": "XOM",
@@ -210,6 +218,14 @@
       "ultima_fecha": "2026-12-12"
     },
     {
+      "ticker": "FRO",
+      "nombre": "Frontline plc",
+      "teatro": "Complejo Israel–Irán",
+      "conflicto": "Irán–Israel–EE.UU.",
+      "veces": 14,
+      "ultima_fecha": "2026-12-16"
+    },
+    {
       "ticker": "FXI",
       "nombre": "iShares China Large-Cap",
       "teatro": "Indo-Pacífico",
@@ -248,14 +264,6 @@
       "conflicto": "Níger",
       "veces": 14,
       "ultima_fecha": "2026-12-11"
-    },
-    {
-      "ticker": "WU",
-      "nombre": "Western Union",
-      "teatro": "Américas",
-      "conflicto": "Haití",
-      "veces": 14,
-      "ultima_fecha": "2026-11-24"
     },
     {
       "ticker": "ZS=F",
@@ -306,14 +314,6 @@
       "ultima_fecha": "2026-12-04"
     },
     {
-      "ticker": "FRO",
-      "nombre": "Frontline plc",
-      "teatro": "Complejo Israel–Irán",
-      "conflicto": "Irán–Israel–EE.UU.",
-      "veces": 13,
-      "ultima_fecha": "2026-12-12"
-    },
-    {
       "ticker": "LIT",
       "nombre": "Global X Lithium & Battery Tech ETF",
       "teatro": "África de Recursos Críticos",
@@ -362,6 +362,14 @@
       "ultima_fecha": "2026-11-20"
     },
     {
+      "ticker": "AMKBY",
+      "nombre": "A.P. Møller-Mærsk (ADR)",
+      "teatro": "Indo-Pacífico",
+      "conflicto": "Disputas marítimas",
+      "veces": 11,
+      "ultima_fecha": "2026-12-16"
+    },
+    {
       "ticker": "ATI",
       "nombre": "ATI Inc",
       "teatro": "Rusia–Ucrania",
@@ -398,14 +406,6 @@
       "nombre": "Apple",
       "teatro": "Indo-Pacífico",
       "conflicto": "China - Taiwán",
-      "veces": 10,
-      "ultima_fecha": "2026-12-11"
-    },
-    {
-      "ticker": "AMKBY",
-      "nombre": "A.P. Møller-Mærsk (ADR)",
-      "teatro": "Indo-Pacífico",
-      "conflicto": "Disputas marítimas",
       "veces": 10,
       "ultima_fecha": "2026-12-11"
     },
@@ -451,6 +451,66 @@
     }
   ],
   "dias": [
+    {
+      "fecha": "2026-12-16",
+      "actualizado_utc": "2026-12-16 09:43:58 UTC",
+      "senales": [
+        {
+          "ticker": "ALI=F",
+          "nombre": "Futuros de Aluminio",
+          "teatro": "Complejo Israel–Irán",
+          "conflicto": "Irán–Israel–EE.UU.",
+          "var_1d_pct": -5.43,
+          "var_30d_pct": -11.99,
+          "z_score": -3.12
+        },
+        {
+          "ticker": "FRO",
+          "nombre": "Frontline plc",
+          "teatro": "Complejo Israel–Irán",
+          "conflicto": "Irán–Israel–EE.UU.",
+          "var_1d_pct": -7.11,
+          "var_30d_pct": -6.82,
+          "z_score": -1.95
+        },
+        {
+          "ticker": "WU",
+          "nombre": "Western Union",
+          "teatro": "Américas",
+          "conflicto": "Haití",
+          "var_1d_pct": 5.3,
+          "var_30d_pct": -7.37,
+          "z_score": 1.69
+        },
+        {
+          "ticker": "AMKBY",
+          "nombre": "A.P. Møller-Mærsk (ADR)",
+          "teatro": "Indo-Pacífico",
+          "conflicto": "Disputas marítimas",
+          "var_1d_pct": -3.93,
+          "var_30d_pct": -2.9,
+          "z_score": -1.62
+        },
+        {
+          "ticker": "GLNCY",
+          "nombre": "Glencore ADR",
+          "teatro": "África de Recursos Críticos",
+          "conflicto": "Rep. Dem. del Congo",
+          "var_1d_pct": -4.28,
+          "var_30d_pct": -13.91,
+          "z_score": -1.61
+        },
+        {
+          "ticker": "INSW",
+          "nombre": "International Seaways",
+          "teatro": "Complejo Israel–Irán",
+          "conflicto": "Irán–Israel–EE.UU.",
+          "var_1d_pct": -4.41,
+          "var_30d_pct": -7.52,
+          "z_score": -1.5
+        }
+      ]
+    },
     {
       "fecha": "2026-12-15",
       "actualizado_utc": "2026-12-15 15:57:34 UTC",
