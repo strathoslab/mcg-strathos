@@ -2,10 +2,10 @@
   "meta": {
     "producto": "Monitor de Conflictos Geopolíticos (MCG) — historial de señales",
     "organizacion": "Strathos Lab",
-    "actualizado_utc": "2026-12-16 09:43:58 UTC",
-    "dias_registrados": 108,
+    "actualizado_utc": "2026-12-17 02:06:56 UTC",
+    "dias_registrados": 109,
     "desde": "2026-07-15",
-    "hasta": "2026-12-16",
+    "hasta": "2026-12-17",
     "encuadre": "Registro histórico de movimientos fuera de rango. La recurrencia indica persistencia de tensión en un activo, no causalidad respecto del conflicto."
   },
   "recurrentes": [
@@ -30,8 +30,8 @@
       "nombre": "Futuros de Aluminio",
       "teatro": "Complejo Israel–Irán",
       "conflicto": "Irán–Israel–EE.UU.",
-      "veces": 27,
-      "ultima_fecha": "2026-12-16"
+      "veces": 28,
+      "ultima_fecha": "2026-12-17"
     },
     {
       "ticker": "ZW=F",
@@ -106,6 +106,14 @@
       "ultima_fecha": "2026-12-11"
     },
     {
+      "ticker": "TTE",
+      "nombre": "TotalEnergies",
+      "teatro": "África de Recursos Críticos",
+      "conflicto": "Mozambique (Cabo Delgado)",
+      "veces": 17,
+      "ultima_fecha": "2026-12-17"
+    },
+    {
       "ticker": "ADM",
       "nombre": "Archer-Daniels-Midland",
       "teatro": "Rusia–Ucrania",
@@ -130,12 +138,12 @@
       "ultima_fecha": "2026-11-24"
     },
     {
-      "ticker": "TTE",
-      "nombre": "TotalEnergies",
-      "teatro": "África de Recursos Críticos",
-      "conflicto": "Mozambique (Cabo Delgado)",
+      "ticker": "XOM",
+      "nombre": "ExxonMobil",
+      "teatro": "Américas",
+      "conflicto": "Venezuela - Guyana",
       "veces": 16,
-      "ultima_fecha": "2026-12-15"
+      "ultima_fecha": "2026-12-17"
     },
     {
       "ticker": "CP",
@@ -144,6 +152,14 @@
       "conflicto": "México",
       "veces": 15,
       "ultima_fecha": "2026-12-11"
+    },
+    {
+      "ticker": "CVX",
+      "nombre": "Chevron",
+      "teatro": "Américas",
+      "conflicto": "Venezuela - Guyana",
+      "veces": 15,
+      "ultima_fecha": "2026-12-17"
     },
     {
       "ticker": "EMB",
@@ -168,14 +184,6 @@
       "conflicto": "Haití",
       "veces": 15,
       "ultima_fecha": "2026-12-16"
-    },
-    {
-      "ticker": "XOM",
-      "nombre": "ExxonMobil",
-      "teatro": "Américas",
-      "conflicto": "Venezuela - Guyana",
-      "veces": 15,
-      "ultima_fecha": "2026-12-12"
     },
     {
       "ticker": "AA",
@@ -210,12 +218,12 @@
       "ultima_fecha": "2026-12-11"
     },
     {
-      "ticker": "CVX",
-      "nombre": "Chevron",
-      "teatro": "Américas",
-      "conflicto": "Venezuela - Guyana",
+      "ticker": "E",
+      "nombre": "Eni SpA (ADR)",
+      "teatro": "África de Recursos Críticos",
+      "conflicto": "Mozambique (Cabo Delgado)",
       "veces": 14,
-      "ultima_fecha": "2026-12-12"
+      "ultima_fecha": "2026-12-17"
     },
     {
       "ticker": "FRO",
@@ -298,14 +306,6 @@
       "ultima_fecha": "2026-12-04"
     },
     {
-      "ticker": "E",
-      "nombre": "Eni SpA (ADR)",
-      "teatro": "África de Recursos Críticos",
-      "conflicto": "Mozambique (Cabo Delgado)",
-      "veces": 13,
-      "ultima_fecha": "2026-12-15"
-    },
-    {
       "ticker": "EC",
       "nombre": "Ecopetrol",
       "teatro": "Américas",
@@ -330,27 +330,27 @@
       "ultima_fecha": "2026-11-06"
     },
     {
-      "ticker": "PANW",
-      "nombre": "Palo Alto Networks",
-      "teatro": "Complejo Israel–Irán",
-      "conflicto": "Irán–Israel–EE.UU.",
-      "veces": 13,
-      "ultima_fecha": "2026-12-04"
-    },
-    {
       "ticker": "MATX",
       "nombre": "Matson Inc",
       "teatro": "Indo-Pacífico",
       "conflicto": "Disputas marítimas",
-      "veces": 12,
-      "ultima_fecha": "2026-11-25"
+      "veces": 13,
+      "ultima_fecha": "2026-12-17"
     },
     {
       "ticker": "NOC",
       "nombre": "Northrop Grumman",
       "teatro": "Indo-Pacífico",
       "conflicto": "China - Taiwán",
-      "veces": 12,
+      "veces": 13,
+      "ultima_fecha": "2026-12-17"
+    },
+    {
+      "ticker": "PANW",
+      "nombre": "Palo Alto Networks",
+      "teatro": "Complejo Israel–Irán",
+      "conflicto": "Irán–Israel–EE.UU.",
+      "veces": 13,
       "ultima_fecha": "2026-12-04"
     },
     {
@@ -360,6 +360,14 @@
       "conflicto": "Rusia - Ucrania",
       "veces": 12,
       "ultima_fecha": "2026-11-20"
+    },
+    {
+      "ticker": "RTX",
+      "nombre": "RTX Corp",
+      "teatro": "Complejo Israel–Irán",
+      "conflicto": "Irán–Israel–EE.UU.",
+      "veces": 12,
+      "ultima_fecha": "2026-12-17"
     },
     {
       "ticker": "AMKBY",
@@ -386,14 +394,6 @@
       "ultima_fecha": "2026-11-24"
     },
     {
-      "ticker": "RTX",
-      "nombre": "RTX Corp",
-      "teatro": "Complejo Israel–Irán",
-      "conflicto": "Irán–Israel–EE.UU.",
-      "veces": 11,
-      "ultima_fecha": "2026-11-10"
-    },
-    {
       "ticker": "ZIM",
       "nombre": "Zim Integrated Shipping",
       "teatro": "Complejo Israel–Irán",
@@ -418,6 +418,14 @@
       "ultima_fecha": "2026-09-26"
     },
     {
+      "ticker": "LMT",
+      "nombre": "Lockheed Martin",
+      "teatro": "Rusia–Ucrania",
+      "conflicto": "Rusia - Ucrania",
+      "veces": 9,
+      "ultima_fecha": "2026-12-17"
+    },
+    {
       "ticker": "MOS",
       "nombre": "Mosaic Company",
       "teatro": "Rusia–Ucrania",
@@ -440,17 +448,96 @@
       "conflicto": "Rusia - Ucrania",
       "veces": 8,
       "ultima_fecha": "2026-11-19"
-    },
-    {
-      "ticker": "LMT",
-      "nombre": "Lockheed Martin",
-      "teatro": "Rusia–Ucrania",
-      "conflicto": "Rusia - Ucrania",
-      "veces": 8,
-      "ultima_fecha": "2026-11-06"
     }
   ],
   "dias": [
+    {
+      "fecha": "2026-12-17",
+      "actualizado_utc": "2026-12-17 02:06:56 UTC",
+      "senales": [
+        {
+          "ticker": "ALI=F",
+          "nombre": "Futuros de Aluminio",
+          "teatro": "Complejo Israel–Irán",
+          "conflicto": "Irán–Israel–EE.UU.",
+          "var_1d_pct": -6.58,
+          "var_30d_pct": -13.05,
+          "z_score": -3.54
+        },
+        {
+          "ticker": "MATX",
+          "nombre": "Matson Inc",
+          "teatro": "Indo-Pacífico",
+          "conflicto": "Disputas marítimas",
+          "var_1d_pct": -5.88,
+          "var_30d_pct": -12.47,
+          "z_score": -2.52
+        },
+        {
+          "ticker": "E",
+          "nombre": "Eni SpA (ADR)",
+          "teatro": "África de Recursos Críticos",
+          "conflicto": "Mozambique (Cabo Delgado)",
+          "var_1d_pct": -3.03,
+          "var_30d_pct": -13.28,
+          "z_score": -1.78
+        },
+        {
+          "ticker": "XOM",
+          "nombre": "ExxonMobil",
+          "teatro": "Américas",
+          "conflicto": "Venezuela - Guyana",
+          "var_1d_pct": -3.04,
+          "var_30d_pct": -13.5,
+          "z_score": -1.72
+        },
+        {
+          "ticker": "NOC",
+          "nombre": "Northrop Grumman",
+          "teatro": "Indo-Pacífico",
+          "conflicto": "China - Taiwán",
+          "var_1d_pct": -2.8,
+          "var_30d_pct": 1.9,
+          "z_score": -1.71
+        },
+        {
+          "ticker": "LMT",
+          "nombre": "Lockheed Martin",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": -3.62,
+          "var_30d_pct": -0.73,
+          "z_score": -1.68
+        },
+        {
+          "ticker": "RTX",
+          "nombre": "RTX Corp",
+          "teatro": "Complejo Israel–Irán",
+          "conflicto": "Irán–Israel–EE.UU.",
+          "var_1d_pct": -2.67,
+          "var_30d_pct": 0.92,
+          "z_score": -1.67
+        },
+        {
+          "ticker": "CVX",
+          "nombre": "Chevron",
+          "teatro": "Américas",
+          "conflicto": "Venezuela - Guyana",
+          "var_1d_pct": -2.77,
+          "var_30d_pct": -12.22,
+          "z_score": -1.64
+        },
+        {
+          "ticker": "TTE",
+          "nombre": "TotalEnergies",
+          "teatro": "África de Recursos Críticos",
+          "conflicto": "Mozambique (Cabo Delgado)",
+          "var_1d_pct": -2.57,
+          "var_30d_pct": -12.68,
+          "z_score": -1.64
+        }
+      ]
+    },
     {
       "fecha": "2026-12-16",
       "actualizado_utc": "2026-12-16 09:43:58 UTC",
