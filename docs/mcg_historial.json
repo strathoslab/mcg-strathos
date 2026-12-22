@@ -2,10 +2,10 @@
   "meta": {
     "producto": "Monitor de Conflictos Geopolíticos (MCG) — historial de señales",
     "organizacion": "Strathos Lab",
-    "actualizado_utc": "2026-12-19 01:04:30 UTC",
-    "dias_registrados": 111,
+    "actualizado_utc": "2026-12-22 03:09:21 UTC",
+    "dias_registrados": 112,
     "desde": "2026-07-15",
-    "hasta": "2026-12-19",
+    "hasta": "2026-12-22",
     "encuadre": "Registro histórico de movimientos fuera de rango. La recurrencia indica persistencia de tensión en un activo, no causalidad respecto del conflicto."
   },
   "recurrentes": [
@@ -18,20 +18,20 @@
       "ultima_fecha": "2026-12-15"
     },
     {
+      "ticker": "ALI=F",
+      "nombre": "Futuros de Aluminio",
+      "teatro": "Complejo Israel–Irán",
+      "conflicto": "Irán–Israel–EE.UU.",
+      "veces": 31,
+      "ultima_fecha": "2026-12-22"
+    },
+    {
       "ticker": "KC=F",
       "nombre": "Futuros de Café (Arábica)",
       "teatro": "Américas",
       "conflicto": "Colombia",
       "veces": 31,
       "ultima_fecha": "2026-12-05"
-    },
-    {
-      "ticker": "ALI=F",
-      "nombre": "Futuros de Aluminio",
-      "teatro": "Complejo Israel–Irán",
-      "conflicto": "Irán–Israel–EE.UU.",
-      "veces": 30,
-      "ultima_fecha": "2026-12-19"
     },
     {
       "ticker": "ZW=F",
@@ -130,6 +130,14 @@
       "ultima_fecha": "2026-11-25"
     },
     {
+      "ticker": "CP",
+      "nombre": "Canadian Pacific Kansas City",
+      "teatro": "Américas",
+      "conflicto": "México",
+      "veces": 16,
+      "ultima_fecha": "2026-12-22"
+    },
+    {
       "ticker": "JPY=X",
       "nombre": "Yen Japonés",
       "teatro": "Indo-Pacífico",
@@ -160,14 +168,6 @@
       "conflicto": "Rusia - Ucrania",
       "veces": 15,
       "ultima_fecha": "2026-12-19"
-    },
-    {
-      "ticker": "CP",
-      "nombre": "Canadian Pacific Kansas City",
-      "teatro": "Américas",
-      "conflicto": "México",
-      "veces": 15,
-      "ultima_fecha": "2026-12-11"
     },
     {
       "ticker": "CVX",
@@ -210,6 +210,14 @@
       "ultima_fecha": "2026-12-16"
     },
     {
+      "ticker": "ZS=F",
+      "nombre": "Futuros de Soja",
+      "teatro": "Rusia–Ucrania",
+      "conflicto": "Rusia - Ucrania",
+      "veces": 15,
+      "ultima_fecha": "2026-12-22"
+    },
+    {
       "ticker": "AA",
       "nombre": "Alcoa Corp",
       "teatro": "Complejo Israel–Irán",
@@ -250,6 +258,14 @@
       "ultima_fecha": "2026-12-15"
     },
     {
+      "ticker": "LNG",
+      "nombre": "Cheniere Energy",
+      "teatro": "Rusia–Ucrania",
+      "conflicto": "Rusia - Ucrania",
+      "veces": 14,
+      "ultima_fecha": "2026-12-22"
+    },
+    {
       "ticker": "LUG.TO",
       "nombre": "Lundin Gold",
       "teatro": "Américas",
@@ -280,14 +296,6 @@
       "conflicto": "Níger",
       "veces": 14,
       "ultima_fecha": "2026-12-11"
-    },
-    {
-      "ticker": "ZS=F",
-      "nombre": "Futuros de Soja",
-      "teatro": "Rusia–Ucrania",
-      "conflicto": "Rusia - Ucrania",
-      "veces": 14,
-      "ultima_fecha": "2026-11-28"
     },
     {
       "ticker": "AMKBY",
@@ -336,14 +344,6 @@
       "conflicto": "Rep. Dem. del Congo",
       "veces": 13,
       "ultima_fecha": "2026-11-28"
-    },
-    {
-      "ticker": "LNG",
-      "nombre": "Cheniere Energy",
-      "teatro": "Rusia–Ucrania",
-      "conflicto": "Rusia - Ucrania",
-      "veces": 13,
-      "ultima_fecha": "2026-11-06"
     },
     {
       "ticker": "NOC",
@@ -451,6 +451,48 @@
     }
   ],
   "dias": [
+    {
+      "fecha": "2026-12-22",
+      "actualizado_utc": "2026-12-22 03:09:21 UTC",
+      "senales": [
+        {
+          "ticker": "ALI=F",
+          "nombre": "Futuros de Aluminio",
+          "teatro": "Complejo Israel–Irán",
+          "conflicto": "Irán–Israel–EE.UU.",
+          "var_1d_pct": -4.52,
+          "var_30d_pct": -1.51,
+          "z_score": -2.75
+        },
+        {
+          "ticker": "ZS=F",
+          "nombre": "Futuros de Soja",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": 1.83,
+          "var_30d_pct": 7.2,
+          "z_score": 1.75
+        },
+        {
+          "ticker": "CP",
+          "nombre": "Canadian Pacific Kansas City",
+          "teatro": "Américas",
+          "conflicto": "México",
+          "var_1d_pct": 2.26,
+          "var_30d_pct": -1.07,
+          "z_score": 1.58
+        },
+        {
+          "ticker": "LNG",
+          "nombre": "Cheniere Energy",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": 2.82,
+          "var_30d_pct": 6.74,
+          "z_score": 1.54
+        }
+      ]
+    },
     {
       "fecha": "2026-12-19",
       "actualizado_utc": "2026-12-19 01:04:30 UTC",
