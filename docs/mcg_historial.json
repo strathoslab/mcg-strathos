@@ -2,10 +2,10 @@
   "meta": {
     "producto": "Monitor de Conflictos Geopolíticos (MCG) — historial de señales",
     "organizacion": "Strathos Lab",
-    "actualizado_utc": "2026-12-23 02:00:13 UTC",
-    "dias_registrados": 113,
+    "actualizado_utc": "2026-12-24 02:18:51 UTC",
+    "dias_registrados": 114,
     "desde": "2026-07-15",
-    "hasta": "2026-12-23",
+    "hasta": "2026-12-24",
     "encuadre": "Registro histórico de movimientos fuera de rango. La recurrencia indica persistencia de tensión en un activo, no causalidad respecto del conflicto."
   },
   "recurrentes": [
@@ -22,16 +22,16 @@
       "nombre": "Futuros de Aluminio",
       "teatro": "Complejo Israel–Irán",
       "conflicto": "Irán–Israel–EE.UU.",
-      "veces": 32,
-      "ultima_fecha": "2026-12-23"
+      "veces": 33,
+      "ultima_fecha": "2026-12-24"
     },
     {
       "ticker": "KC=F",
       "nombre": "Futuros de Café (Arábica)",
       "teatro": "Américas",
       "conflicto": "Colombia",
-      "veces": 31,
-      "ultima_fecha": "2026-12-05"
+      "veces": 32,
+      "ultima_fecha": "2026-12-24"
     },
     {
       "ticker": "ZW=F",
@@ -46,16 +46,24 @@
       "nombre": "Gas Natural",
       "teatro": "Rusia–Ucrania",
       "conflicto": "Rusia - Ucrania",
-      "veces": 23,
-      "ultima_fecha": "2026-12-18"
+      "veces": 24,
+      "ultima_fecha": "2026-12-24"
     },
     {
       "ticker": "BZ=F",
       "nombre": "Petróleo Brent",
       "teatro": "Rusia–Ucrania",
       "conflicto": "Rusia - Ucrania",
-      "veces": 20,
-      "ultima_fecha": "2026-12-12"
+      "veces": 21,
+      "ultima_fecha": "2026-12-24"
+    },
+    {
+      "ticker": "MP",
+      "nombre": "MP Materials",
+      "teatro": "Indo-Pacífico",
+      "conflicto": "China - Taiwán",
+      "veces": 19,
+      "ultima_fecha": "2026-12-24"
     },
     {
       "ticker": "GC=F",
@@ -72,14 +80,6 @@
       "conflicto": "Rep. Dem. del Congo",
       "veces": 18,
       "ultima_fecha": "2026-12-16"
-    },
-    {
-      "ticker": "MP",
-      "nombre": "MP Materials",
-      "teatro": "Indo-Pacífico",
-      "conflicto": "China - Taiwán",
-      "veces": 18,
-      "ultima_fecha": "2026-11-21"
     },
     {
       "ticker": "CP",
@@ -451,6 +451,57 @@
     }
   ],
   "dias": [
+    {
+      "fecha": "2026-12-24",
+      "actualizado_utc": "2026-12-24 02:18:51 UTC",
+      "senales": [
+        {
+          "ticker": "ALI=F",
+          "nombre": "Futuros de Aluminio",
+          "teatro": "Complejo Israel–Irán",
+          "conflicto": "Irán–Israel–EE.UU.",
+          "var_1d_pct": -6.27,
+          "var_30d_pct": -7.72,
+          "z_score": -3.47
+        },
+        {
+          "ticker": "MP",
+          "nombre": "MP Materials",
+          "teatro": "Indo-Pacífico",
+          "conflicto": "China - Taiwán",
+          "var_1d_pct": 13.95,
+          "var_30d_pct": 20.27,
+          "z_score": 2.93
+        },
+        {
+          "ticker": "NG=F",
+          "nombre": "Gas Natural",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": -11.99,
+          "var_30d_pct": -1.07,
+          "z_score": -2.7
+        },
+        {
+          "ticker": "KC=F",
+          "nombre": "Futuros de Café (Arábica)",
+          "teatro": "Américas",
+          "conflicto": "Colombia",
+          "var_1d_pct": 4.78,
+          "var_30d_pct": 7.09,
+          "z_score": 2.38
+        },
+        {
+          "ticker": "BZ=F",
+          "nombre": "Petróleo Brent",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": -5.88,
+          "var_30d_pct": -1.11,
+          "z_score": -2.29
+        }
+      ]
+    },
     {
       "fecha": "2026-12-23",
       "actualizado_utc": "2026-12-23 02:00:13 UTC",
