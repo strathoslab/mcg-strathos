@@ -2,10 +2,10 @@
   "meta": {
     "producto": "Monitor de Conflictos Geopolíticos (MCG) — historial de señales",
     "organizacion": "Strathos Lab",
-    "actualizado_utc": "2026-12-25 02:16:16 UTC",
-    "dias_registrados": 115,
+    "actualizado_utc": "2026-12-26 02:06:26 UTC",
+    "dias_registrados": 116,
     "desde": "2026-07-15",
-    "hasta": "2026-12-25",
+    "hasta": "2026-12-26",
     "encuadre": "Registro histórico de movimientos fuera de rango. La recurrencia indica persistencia de tensión en un activo, no causalidad respecto del conflicto."
   },
   "recurrentes": [
@@ -451,6 +451,11 @@
     }
   ],
   "dias": [
+    {
+      "fecha": "2026-12-26",
+      "actualizado_utc": "2026-12-26 02:06:26 UTC",
+      "senales": []
+    },
     {
       "fecha": "2026-12-25",
       "actualizado_utc": "2026-12-25 02:16:16 UTC",
