@@ -2,10 +2,10 @@
   "meta": {
     "producto": "Monitor de Conflictos Geopolíticos (MCG) — historial de señales",
     "organizacion": "Strathos Lab",
-    "actualizado_utc": "2026-12-26 02:06:26 UTC",
-    "dias_registrados": 116,
+    "actualizado_utc": "2026-12-29 04:09:38 UTC",
+    "dias_registrados": 117,
     "desde": "2026-07-15",
-    "hasta": "2026-12-26",
+    "hasta": "2026-12-29",
     "encuadre": "Registro histórico de movimientos fuera de rango. La recurrencia indica persistencia de tensión en un activo, no causalidad respecto del conflicto."
   },
   "recurrentes": [
@@ -22,8 +22,8 @@
       "nombre": "Futuros de Aluminio",
       "teatro": "Complejo Israel–Irán",
       "conflicto": "Irán–Israel–EE.UU.",
-      "veces": 34,
-      "ultima_fecha": "2026-12-25"
+      "veces": 35,
+      "ultima_fecha": "2026-12-29"
     },
     {
       "ticker": "KC=F",
@@ -34,20 +34,20 @@
       "ultima_fecha": "2026-12-24"
     },
     {
+      "ticker": "NG=F",
+      "nombre": "Gas Natural",
+      "teatro": "Rusia–Ucrania",
+      "conflicto": "Rusia - Ucrania",
+      "veces": 26,
+      "ultima_fecha": "2026-12-29"
+    },
+    {
       "ticker": "ZW=F",
       "nombre": "Futuros de Trigo",
       "teatro": "Rusia–Ucrania",
       "conflicto": "Rusia - Ucrania",
       "veces": 26,
       "ultima_fecha": "2026-12-15"
-    },
-    {
-      "ticker": "NG=F",
-      "nombre": "Gas Natural",
-      "teatro": "Rusia–Ucrania",
-      "conflicto": "Rusia - Ucrania",
-      "veces": 25,
-      "ultima_fecha": "2026-12-25"
     },
     {
       "ticker": "BZ=F",
@@ -122,6 +122,14 @@
       "ultima_fecha": "2026-12-19"
     },
     {
+      "ticker": "JPY=X",
+      "nombre": "Yen Japonés",
+      "teatro": "Indo-Pacífico",
+      "conflicto": "China - Taiwán",
+      "veces": 17,
+      "ultima_fecha": "2026-12-29"
+    },
+    {
       "ticker": "TTE",
       "nombre": "TotalEnergies",
       "teatro": "África de Recursos Críticos",
@@ -130,20 +138,20 @@
       "ultima_fecha": "2026-12-17"
     },
     {
+      "ticker": "ZS=F",
+      "nombre": "Futuros de Soja",
+      "teatro": "Rusia–Ucrania",
+      "conflicto": "Rusia - Ucrania",
+      "veces": 17,
+      "ultima_fecha": "2026-12-29"
+    },
+    {
       "ticker": "ADM",
       "nombre": "Archer-Daniels-Midland",
       "teatro": "Rusia–Ucrania",
       "conflicto": "Rusia - Ucrania",
       "veces": 16,
       "ultima_fecha": "2026-11-25"
-    },
-    {
-      "ticker": "JPY=X",
-      "nombre": "Yen Japonés",
-      "teatro": "Indo-Pacífico",
-      "conflicto": "China - Taiwán",
-      "veces": 16,
-      "ultima_fecha": "2026-12-18"
     },
     {
       "ticker": "REMX",
@@ -160,14 +168,6 @@
       "conflicto": "Venezuela - Guyana",
       "veces": 16,
       "ultima_fecha": "2026-12-17"
-    },
-    {
-      "ticker": "ZS=F",
-      "nombre": "Futuros de Soja",
-      "teatro": "Rusia–Ucrania",
-      "conflicto": "Rusia - Ucrania",
-      "veces": 16,
-      "ultima_fecha": "2026-12-23"
     },
     {
       "ticker": "CCJ",
@@ -451,6 +451,48 @@
     }
   ],
   "dias": [
+    {
+      "fecha": "2026-12-29",
+      "actualizado_utc": "2026-12-29 04:09:38 UTC",
+      "senales": [
+        {
+          "ticker": "NG=F",
+          "nombre": "Gas Natural",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": -20.35,
+          "var_30d_pct": -16.09,
+          "z_score": -3.82
+        },
+        {
+          "ticker": "ALI=F",
+          "nombre": "Futuros de Aluminio",
+          "teatro": "Complejo Israel–Irán",
+          "conflicto": "Irán–Israel–EE.UU.",
+          "var_1d_pct": -5.4,
+          "var_30d_pct": -8.33,
+          "z_score": -3.13
+        },
+        {
+          "ticker": "JPY=X",
+          "nombre": "Yen Japonés",
+          "teatro": "Indo-Pacífico",
+          "conflicto": "China - Taiwán",
+          "var_1d_pct": 0.48,
+          "var_30d_pct": 2.13,
+          "z_score": 2.03
+        },
+        {
+          "ticker": "ZS=F",
+          "nombre": "Futuros de Soja",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": -1.74,
+          "var_30d_pct": 1.02,
+          "z_score": -1.7
+        }
+      ]
+    },
     {
       "fecha": "2026-12-26",
       "actualizado_utc": "2026-12-26 02:06:26 UTC",
