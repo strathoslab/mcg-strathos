@@ -2,10 +2,10 @@
   "meta": {
     "producto": "Monitor de Conflictos Geopolíticos (MCG) — historial de señales",
     "organizacion": "Strathos Lab",
-    "actualizado_utc": "2026-12-29 04:09:38 UTC",
-    "dias_registrados": 117,
+    "actualizado_utc": "2026-12-30 02:31:48 UTC",
+    "dias_registrados": 118,
     "desde": "2026-07-15",
-    "hasta": "2026-12-29",
+    "hasta": "2026-12-30",
     "encuadre": "Registro histórico de movimientos fuera de rango. La recurrencia indica persistencia de tensión en un activo, no causalidad respecto del conflicto."
   },
   "recurrentes": [
@@ -22,8 +22,8 @@
       "nombre": "Futuros de Aluminio",
       "teatro": "Complejo Israel–Irán",
       "conflicto": "Irán–Israel–EE.UU.",
-      "veces": 35,
-      "ultima_fecha": "2026-12-29"
+      "veces": 36,
+      "ultima_fecha": "2026-12-30"
     },
     {
       "ticker": "KC=F",
@@ -54,8 +54,8 @@
       "nombre": "Petróleo Brent",
       "teatro": "Rusia–Ucrania",
       "conflicto": "Rusia - Ucrania",
-      "veces": 21,
-      "ultima_fecha": "2026-12-24"
+      "veces": 22,
+      "ultima_fecha": "2026-12-30"
     },
     {
       "ticker": "MP",
@@ -451,6 +451,30 @@
     }
   ],
   "dias": [
+    {
+      "fecha": "2026-12-30",
+      "actualizado_utc": "2026-12-30 02:31:48 UTC",
+      "senales": [
+        {
+          "ticker": "ALI=F",
+          "nombre": "Futuros de Aluminio",
+          "teatro": "Complejo Israel–Irán",
+          "conflicto": "Irán–Israel–EE.UU.",
+          "var_1d_pct": -3.22,
+          "var_30d_pct": -8.93,
+          "z_score": -2.0
+        },
+        {
+          "ticker": "BZ=F",
+          "nombre": "Petróleo Brent",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": -4.24,
+          "var_30d_pct": -9.55,
+          "z_score": -1.74
+        }
+      ]
+    },
     {
       "fecha": "2026-12-29",
       "actualizado_utc": "2026-12-29 04:09:38 UTC",
