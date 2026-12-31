@@ -2,10 +2,10 @@
   "meta": {
     "producto": "Monitor de Conflictos Geopolíticos (MCG) — historial de señales",
     "organizacion": "Strathos Lab",
-    "actualizado_utc": "2026-12-30 02:31:48 UTC",
-    "dias_registrados": 118,
+    "actualizado_utc": "2026-12-31 02:18:55 UTC",
+    "dias_registrados": 119,
     "desde": "2026-07-15",
-    "hasta": "2026-12-30",
+    "hasta": "2026-12-31",
     "encuadre": "Registro histórico de movimientos fuera de rango. La recurrencia indica persistencia de tensión en un activo, no causalidad respecto del conflicto."
   },
   "recurrentes": [
@@ -22,8 +22,8 @@
       "nombre": "Futuros de Aluminio",
       "teatro": "Complejo Israel–Irán",
       "conflicto": "Irán–Israel–EE.UU.",
-      "veces": 36,
-      "ultima_fecha": "2026-12-30"
+      "veces": 37,
+      "ultima_fecha": "2026-12-31"
     },
     {
       "ticker": "KC=F",
@@ -38,8 +38,8 @@
       "nombre": "Gas Natural",
       "teatro": "Rusia–Ucrania",
       "conflicto": "Rusia - Ucrania",
-      "veces": 26,
-      "ultima_fecha": "2026-12-29"
+      "veces": 27,
+      "ultima_fecha": "2026-12-31"
     },
     {
       "ticker": "ZW=F",
@@ -82,6 +82,14 @@
       "ultima_fecha": "2026-12-16"
     },
     {
+      "ticker": "INSW",
+      "nombre": "International Seaways",
+      "teatro": "Complejo Israel–Irán",
+      "conflicto": "Irán–Israel–EE.UU.",
+      "veces": 18,
+      "ultima_fecha": "2026-12-31"
+    },
+    {
       "ticker": "CP",
       "nombre": "Canadian Pacific Kansas City",
       "teatro": "Américas",
@@ -112,14 +120,6 @@
       "conflicto": "México",
       "veces": 17,
       "ultima_fecha": "2026-12-11"
-    },
-    {
-      "ticker": "INSW",
-      "nombre": "International Seaways",
-      "teatro": "Complejo Israel–Irán",
-      "conflicto": "Irán–Israel–EE.UU.",
-      "veces": 17,
-      "ultima_fecha": "2026-12-19"
     },
     {
       "ticker": "JPY=X",
@@ -451,6 +451,39 @@
     }
   ],
   "dias": [
+    {
+      "fecha": "2026-12-31",
+      "actualizado_utc": "2026-12-31 02:18:55 UTC",
+      "senales": [
+        {
+          "ticker": "ALI=F",
+          "nombre": "Futuros de Aluminio",
+          "teatro": "Complejo Israel–Irán",
+          "conflicto": "Irán–Israel–EE.UU.",
+          "var_1d_pct": -3.71,
+          "var_30d_pct": -9.05,
+          "z_score": -2.24
+        },
+        {
+          "ticker": "NG=F",
+          "nombre": "Gas Natural",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": -10.29,
+          "var_30d_pct": -18.33,
+          "z_score": -2.12
+        },
+        {
+          "ticker": "INSW",
+          "nombre": "International Seaways",
+          "teatro": "Complejo Israel–Irán",
+          "conflicto": "Irán–Israel–EE.UU.",
+          "var_1d_pct": 6.09,
+          "var_30d_pct": 20.74,
+          "z_score": 2.09
+        }
+      ]
+    },
     {
       "fecha": "2026-12-30",
       "actualizado_utc": "2026-12-30 02:31:48 UTC",
