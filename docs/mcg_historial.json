@@ -2,10 +2,10 @@
   "meta": {
     "producto": "Monitor de Conflictos Geopolíticos (MCG) — historial de señales",
     "organizacion": "Strathos Lab",
-    "actualizado_utc": "2027-01-01 02:32:12 UTC",
-    "dias_registrados": 120,
+    "actualizado_utc": "2027-01-02 02:30:10 UTC",
+    "dias_registrados": 121,
     "desde": "2026-07-15",
-    "hasta": "2027-01-01",
+    "hasta": "2027-01-02",
     "encuadre": "Registro histórico de movimientos fuera de rango. La recurrencia indica persistencia de tensión en un activo, no causalidad respecto del conflicto."
   },
   "recurrentes": [
@@ -54,16 +54,16 @@
       "nombre": "Petróleo Brent",
       "teatro": "Rusia–Ucrania",
       "conflicto": "Rusia - Ucrania",
-      "veces": 23,
-      "ultima_fecha": "2027-01-01"
+      "veces": 24,
+      "ultima_fecha": "2027-01-02"
     },
     {
       "ticker": "GLNCY",
       "nombre": "Glencore ADR",
       "teatro": "África de Recursos Críticos",
       "conflicto": "Rep. Dem. del Congo",
-      "veces": 19,
-      "ultima_fecha": "2027-01-01"
+      "veces": 20,
+      "ultima_fecha": "2027-01-02"
     },
     {
       "ticker": "MP",
@@ -130,6 +130,14 @@
       "ultima_fecha": "2026-12-29"
     },
     {
+      "ticker": "PA=F",
+      "nombre": "Futuros de Paladio",
+      "teatro": "Rusia–Ucrania",
+      "conflicto": "Rusia - Ucrania",
+      "veces": 17,
+      "ultima_fecha": "2027-01-02"
+    },
+    {
       "ticker": "TTE",
       "nombre": "TotalEnergies",
       "teatro": "África de Recursos Críticos",
@@ -154,12 +162,20 @@
       "ultima_fecha": "2026-11-25"
     },
     {
-      "ticker": "PA=F",
-      "nombre": "Futuros de Paladio",
-      "teatro": "Rusia–Ucrania",
-      "conflicto": "Rusia - Ucrania",
+      "ticker": "CL=F",
+      "nombre": "Petróleo WTI",
+      "teatro": "Complejo Israel–Irán",
+      "conflicto": "Irán–Israel–EE.UU.",
       "veces": 16,
-      "ultima_fecha": "2027-01-01"
+      "ultima_fecha": "2027-01-02"
+    },
+    {
+      "ticker": "EMB",
+      "nombre": "iShares J.P. Morgan EM Bond ETF",
+      "teatro": "Américas",
+      "conflicto": "Ecuador",
+      "veces": 16,
+      "ultima_fecha": "2027-01-02"
     },
     {
       "ticker": "REMX",
@@ -186,12 +202,12 @@
       "ultima_fecha": "2026-12-19"
     },
     {
-      "ticker": "CL=F",
-      "nombre": "Petróleo WTI",
-      "teatro": "Complejo Israel–Irán",
-      "conflicto": "Irán–Israel–EE.UU.",
+      "ticker": "COPX",
+      "nombre": "Global X Copper Miners ETF",
+      "teatro": "África de Recursos Críticos",
+      "conflicto": "Rep. Dem. del Congo",
       "veces": 15,
-      "ultima_fecha": "2027-01-01"
+      "ultima_fecha": "2027-01-02"
     },
     {
       "ticker": "CVX",
@@ -208,14 +224,6 @@
       "conflicto": "Mozambique (Cabo Delgado)",
       "veces": 15,
       "ultima_fecha": "2026-12-19"
-    },
-    {
-      "ticker": "EMB",
-      "nombre": "iShares J.P. Morgan EM Bond ETF",
-      "teatro": "Américas",
-      "conflicto": "Ecuador",
-      "veces": 15,
-      "ultima_fecha": "2026-11-24"
     },
     {
       "ticker": "LNG",
@@ -240,14 +248,6 @@
       "conflicto": "Irán–Israel–EE.UU.",
       "veces": 14,
       "ultima_fecha": "2026-11-24"
-    },
-    {
-      "ticker": "COPX",
-      "nombre": "Global X Copper Miners ETF",
-      "teatro": "África de Recursos Críticos",
-      "conflicto": "Rep. Dem. del Congo",
-      "veces": 14,
-      "ultima_fecha": "2026-12-11"
     },
     {
       "ticker": "FRO",
@@ -451,6 +451,66 @@
     }
   ],
   "dias": [
+    {
+      "fecha": "2027-01-02",
+      "actualizado_utc": "2027-01-02 02:30:10 UTC",
+      "senales": [
+        {
+          "ticker": "EMB",
+          "nombre": "iShares J.P. Morgan EM Bond ETF",
+          "teatro": "Américas",
+          "conflicto": "Ecuador",
+          "var_1d_pct": -0.85,
+          "var_30d_pct": -0.91,
+          "z_score": -2.45
+        },
+        {
+          "ticker": "GLNCY",
+          "nombre": "Glencore ADR",
+          "teatro": "África de Recursos Críticos",
+          "conflicto": "Rep. Dem. del Congo",
+          "var_1d_pct": 5.83,
+          "var_30d_pct": 3.97,
+          "z_score": 2.25
+        },
+        {
+          "ticker": "COPX",
+          "nombre": "Global X Copper Miners ETF",
+          "teatro": "África de Recursos Críticos",
+          "conflicto": "Rep. Dem. del Congo",
+          "var_1d_pct": 7.29,
+          "var_30d_pct": -0.68,
+          "z_score": 2.24
+        },
+        {
+          "ticker": "CL=F",
+          "nombre": "Petróleo WTI",
+          "teatro": "Complejo Israel–Irán",
+          "conflicto": "Irán–Israel–EE.UU.",
+          "var_1d_pct": 5.91,
+          "var_30d_pct": -6.41,
+          "z_score": 2.17
+        },
+        {
+          "ticker": "PA=F",
+          "nombre": "Futuros de Paladio",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": 6.79,
+          "var_30d_pct": 7.09,
+          "z_score": 2.02
+        },
+        {
+          "ticker": "BZ=F",
+          "nombre": "Petróleo Brent",
+          "teatro": "Rusia–Ucrania",
+          "conflicto": "Rusia - Ucrania",
+          "var_1d_pct": 3.79,
+          "var_30d_pct": -4.71,
+          "z_score": 1.59
+        }
+      ]
+    },
     {
       "fecha": "2027-01-01",
       "actualizado_utc": "2027-01-01 02:32:12 UTC",
